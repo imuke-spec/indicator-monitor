@@ -7,7 +7,7 @@
     "calendar": "Extra events merged with the hard-coded list: [{ id, title, time (ISO-8601), note? }].",
     "confidence": "{ score: number 0-100, prev?: previous score, asOf: ISO-8601 timestamp, rationale?: string, history?: [{ date: 'YYYY-MM-DD', score: number }], factors?: [{ category: string, factor: string, state: string, impact: 'positive'|'negative'|'neutral' }] }. Backward compatible: omit the field or omit factors on older files. The page renders the dial and factor table from this object only (no live API)."
   },
-  "asOf": "2026-11-29T07:00:00Z",
+  "asOf": "2026-11-30T07:00:00Z",
   "macro": {
     "us2y": {
       "value": 4.69,
@@ -265,10 +265,10 @@
   },
   "strategyAvgCost": 75446,
   "confidence": {
-    "score": 12,
+    "score": 14,
     "prev": 12,
-    "asOf": "2026-11-29T07:00:00Z",
-    "rationale": "Unchanged at 12 — weekend with no new ETF, bond or data print: the MACD bull cross is holding and the histogram is growing (+185 live), but BTC is pinned under 60k, 17% below the 200D and still in RMI SELL; the last prints still read ETFs −$389.0M (8th red day, Nov −$5.78B), 10y 4.94%, HY OAS 3.77% and a Dec hike ~priced, and an 8th straight red week is likely at tonight's close.",
+    "asOf": "2026-11-30T07:00:00Z",
+    "rationale": "Up 2 to 14 — Sunday's squeeze reclaimed 60k (liqs 62% shorts), the MACD bull cross is strengthening (hist +327 live) and F&G lifted 11→19, but BTC is still in RMI SELL, 16% under the 200D, just printed an 8th red week, and faces MSCI's MSTR exit plus the monthly close today with the last prints still ETFs −$389.0M (8 red days, Nov −$5.78B), 10y 4.94%, HY OAS 3.77% and a Dec hike ~priced.",
     "history": [
       {
         "date": "2026-11-08",
@@ -353,6 +353,10 @@
       {
         "date": "2026-11-29",
         "score": 12
+      },
+      {
+        "date": "2026-11-30",
+        "score": 14
       }
     ],
     "factors": [
@@ -377,109 +381,103 @@
       {
         "category": "Macro / Cost of Money",
         "factor": "Fed path",
-        "state": "Dec 25bp hike ~99–100% priced (27 Nov)",
+        "state": "Dec 25bp hike ~99–100% priced (27 Nov); FOMC 9 Dec",
         "impact": "negative"
       },
       {
         "category": "Macro / Cost of Money",
         "factor": "Oil",
-        "state": "Brent $95.44 (27 Nov); OPEC+ today 13:00 GMT, Q1 hold expected",
-        "impact": "negative"
+        "state": "OPEC+ held targets, 2027 quotas deferred to Jun; Brent <$96",
+        "impact": "neutral"
       },
       {
         "category": "Macro / Cost of Money",
         "factor": "Dollar",
-        "state": "Highest since Mar 2025 (27 Nov)",
+        "state": "Firmer vs almost all majors Mon Asia; near Mar 2025 highs",
         "impact": "negative"
       },
       {
         "category": "Flows & Positioning",
         "factor": "Spot BTC ETFs",
-        "state": "Fri −$389.0M (IBIT −327.2); 8 red days; Nov −$5.78B",
+        "state": "Fri −$389.0M (IBIT −327.2); 8 red days; Nov −$5.78B; next print tonight",
         "impact": "negative"
       },
       {
         "category": "Flows & Positioning",
         "factor": "Strategy / treasuries",
-        "state": "Avg cost $75,446; price ~21% under; mNAV ~0.74x; MSCI exit 30 Nov",
+        "state": "Saylor tracker hint, 8-K likely today; avg $75,446, ~20% under; MSCI exit today",
         "impact": "negative"
       },
       {
         "category": "Flows & Positioning",
         "factor": "Whales",
-        "state": "1k–10k BTC cohort +121k BTC since 30 Sep (CryptoQuant)",
+        "state": "1k–10k BTC cohort accumulating (CryptoQuant); dormant wallet −260 BTC off Binance",
         "impact": "positive"
       },
       {
         "category": "Flows & Positioning",
         "factor": "Leverage",
-        "state": "OI $40.98B flat; Binance L/S 3.11, whales 17% long",
+        "state": "Binance OI 100.5k BTC (+0.9%); L/S 2.81, whales 17% long vs crowd 74%",
         "impact": "negative"
       },
       {
         "category": "Flows & Positioning",
         "factor": "Funding / liqs",
-        "state": "Funding +0.002–0.004%; $145M liqs, 75% longs",
+        "state": "Funding +0.006%; BTC liqs $135M, 62% shorts (squeeze)",
         "impact": "neutral"
       },
       {
         "category": "Market Structure & Sentiment",
         "factor": "Trend",
-        "state": "RMI SELL since 15 Oct (RMI 27.1); under EMA12/21",
+        "state": "RMI SELL since 15 Oct (RMI 30.0, line 64,136); under EMA12/21",
         "impact": "negative"
       },
       {
         "category": "Market Structure & Sentiment",
         "factor": "MACD",
-        "state": "Bull cross holding; hist +99 close, +185 live (growing)",
+        "state": "Bull cross strengthening; hist +220 close, +327 live",
         "impact": "positive"
       },
       {
         "category": "Market Structure & Sentiment",
         "factor": "SMA200",
-        "state": "−17.0% under 200D (71,666)",
+        "state": "−16.1% under 200D (71,564)",
         "impact": "negative"
       },
       {
         "category": "Market Structure & Sentiment",
         "factor": "Price action",
-        "state": "Pinned 58.9–60.3k; Sat close 59,373 (−0.9%)",
-        "impact": "negative"
+        "state": "Wick 58,237 → 61,000; 60k reclaimed; 8th red week (close 60,013)",
+        "impact": "neutral"
       },
       {
         "category": "Market Structure & Sentiment",
         "factor": "Fear & Greed / RSI",
-        "state": "F&G 11, RSI 26.1; ~55% of supply at a loss",
+        "state": "F&G 19 (from 11), RSI 28.9 — capitulation zone, lifting",
         "impact": "neutral"
       },
       {
         "category": "Event Risk",
-        "factor": "OPEC+ / weekly close",
-        "state": "Sun 29 Nov; 8th red week unless close >61,271",
-        "impact": "negative"
-      },
-      {
-        "category": "Event Risk",
         "factor": "MSCI / monthly close",
-        "state": "MSTR removal + Nov close 30 Nov (~−25% month)",
+        "state": "MSTR deleted at today's close; Nov −22.6%, worst since Jun 2022",
         "impact": "negative"
       },
       {
         "category": "Event Risk",
         "factor": "ISM 1 Dec / NFP 4 Dec / FOMC 9 Dec",
-        "state": "Hike priced; NFP fcst 90k; data can only add hawkish tail",
+        "state": "Hike priced; NFP fcst ~90k; data can only add hawkish tail",
         "impact": "negative"
       },
       {
         "category": "Structural",
         "factor": "AI concentration",
-        "state": "NVDA +19.9% wk; GTC DC 30 Nov–3 Dec, Huang Senate 3 Dec; BTC not participating",
+        "state": "Mon risk-on = AI rebound again (NDX fut +1%); GTC DC, Huang Senate 3 Dec",
         "impact": "negative"
       },
       {
         "category": "Structural",
         "factor": "Policy",
-        "state": "SBR bill on House floor list; <5% odds before 2027",
+        "state": "SBR bill <5% odds before 2027; Dem Congress 2027 regulatory risk",
         "impact": "neutral"
       }
     ]
@@ -609,25 +607,37 @@
       "id": "opec-2026-11-29",
       "title": "OPEC+ ministerial meeting (2027 output policy)",
       "time": "2026-11-29T13:00:00Z",
-      "note": "Virtual, first session 13:00 GMT; agreement in principle to hold Q1 2027 targets (Reuters via Al-Monitor); Iraq disputes new capacity baseline; Brent $95.44"
+      "note": "Result: targets unchanged (held through Q1 2027 per delegates); 2027 quotas/capacity baselines deferred to 6 Jun 2027 after Iraq disputed 4.9M bpd assessment (OPEC/CNBC); Brent <$96"
     },
     {
       "id": "weekly-close-2026-11-29",
       "title": "BTC weekly close",
       "time": "2026-11-29T23:59:00Z",
-      "note": "Week open 61,271; BTC ~59,470 at 07:00 GMT (−2.9%); close below = 8th straight red week"
+      "note": "Result: closed 60,013 (O 61,271 H 64,603 L 57,300, −2.05%); 8th straight red week; Sun wick 58,237 → 61,000 short squeeze"
+    },
+    {
+      "id": "china-pmi-2026-11-30",
+      "title": "China NBS PMIs (Nov)",
+      "time": "2026-11-30T01:30:00Z",
+      "note": "Result: manufacturing 49.4 (in line, Oct 49.3), new orders 49.4, input prices 49.5 (−7.3), composite 50.0 (NBS)"
     },
     {
       "id": "mstr-8k-2026-11-30",
       "title": "Strategy weekly 8-K (BTC purchases)",
       "time": "2026-11-30T12:00:00Z",
-      "note": "Expected Monday filing; holds 851,305 BTC at avg $75,446 (23 Nov 8-K)"
+      "note": "Saylor tracker post Sun 29 Nov (\"The dots add up\") — buy disclosure likely; holds 851,305 BTC at avg $75,446 (23 Nov 8-K)"
     },
     {
       "id": "nvda-gtc-dc-2026-11-30",
       "title": "Nvidia GTC Washington DC (30 Nov–3 Dec)",
       "time": "2026-11-30T14:00:00Z",
       "note": "AI policy/public-sector focus; four exec keynotes (Newsquawk week ahead); AI concentration read-through"
+    },
+    {
+      "id": "chicago-pmi-2026-11-30",
+      "title": "US Chicago PMI (Nov)",
+      "time": "2026-11-30T14:45:00Z",
+      "note": "Listed for today (Hotcoin week ahead)"
     },
     {
       "id": "msci-mstr-2026-11-30",
@@ -639,7 +649,7 @@
       "id": "monthly-close-2026-11-30",
       "title": "BTC November monthly close",
       "time": "2026-11-30T23:59:00Z",
-      "note": "Same day as MSCI MSTR removal; van de Poppe flags monthly close for December depth"
+      "note": "Nov −22.6% vs 77,582 open at 07:00 GMT (worst month since Jun 2022); same day as MSCI MSTR removal"
     },
     {
       "id": "ism-jolts-2026-12-01",
