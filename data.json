@@ -7,23 +7,23 @@
     "calendar": "Extra events merged with the hard-coded list: [{ id, title, time (ISO-8601), note? }].",
     "confidence": "{ score: number 0-100, prev?: previous score, asOf: ISO-8601 timestamp, rationale?: string, history?: [{ date: 'YYYY-MM-DD', score: number }], factors?: [{ category: string, factor: string, state: string, impact: 'positive'|'negative'|'neutral' }] }. Backward compatible: omit the field or omit factors on older files. The page renders the dial and factor table from this object only (no live API)."
   },
-  "asOf": "2026-12-01T07:00:00Z",
+  "asOf": "2026-12-02T07:15:00Z",
   "macro": {
     "us2y": {
-      "value": 4.74,
-      "asOf": "2026-11-30",
+      "value": 4.84,
+      "asOf": "2026-12-01",
       "source": "US Treasury close",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
     },
     "us10y": {
-      "value": 4.93,
-      "asOf": "2026-11-30",
+      "value": 5.06,
+      "asOf": "2026-12-01",
       "source": "US Treasury close",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
     },
     "hyCredit": {
-      "value": 3.68,
-      "asOf": "2026-11-27",
+      "value": 3.6,
+      "asOf": "2026-11-30",
       "source": "ICE BofA HY OAS",
       "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
     }
@@ -32,9 +32,26 @@
     "source": "Farside",
     "url": "https://farside.co.uk/btc/",
     "altUrl": "https://sosovalue.com/assets/etf/us-btc-spot",
-    "latestDate": "2026-11-30",
+    "latestDate": "2026-12-01",
     "unit": "USD millions",
     "days": [
+      {
+        "date": "2026-12-01",
+        "total": -314.4,
+        "IBIT": -398.4,
+        "FBTC": 21.0,
+        "BITB": -18.0,
+        "ARKB": 0.0,
+        "BTCO": 0.0,
+        "EZBC": 0.0,
+        "BRRR": 0.0,
+        "HODL": 0.0,
+        "BTCW": 0.0,
+        "MSBT": 5.2,
+        "GBTC": 41.9,
+        "BTC": 33.9,
+        "note": "10th straight outflow day; ex-IBIT +84.0"
+      },
       {
         "date": "2026-11-30",
         "total": -423.5,
@@ -245,31 +262,15 @@
         "MSBT": 9.0,
         "GBTC": -39.1,
         "BTC": 0.0
-      },
-      {
-        "date": "2026-11-10",
-        "total": -95.0,
-        "IBIT": -78.2,
-        "FBTC": -36.8,
-        "BITB": 0.0,
-        "ARKB": 0.0,
-        "BTCO": 0.0,
-        "EZBC": 0.0,
-        "BRRR": 0.0,
-        "HODL": 0.0,
-        "BTCW": 0.0,
-        "MSBT": 20.0,
-        "GBTC": 0.0,
-        "BTC": 0.0
       }
     ]
   },
   "strategyAvgCost": 75424,
   "confidence": {
-    "score": 15,
-    "prev": 14,
-    "asOf": "2026-12-01T07:00:00Z",
-    "rationale": "Up 1 to 15 — MSCI's MSTR exit is done, Strategy bought 1,195 BTC (largest in 4 wks), HY OAS eased to 3.68% and the MACD bull cross keeps strengthening (hist +436 live) with Glassnode's biggest bid wall since July at 50–56k; but ETFs bled a 9th straight day (−$423.5M, IBIT −410.0; Nov −$6.20B record), F&G fell back to 12, 2y rose to 4.74% with a Dec hike ~99% priced, and BTC is still RMI SELL and 15% under the 200D.",
+    "score": 14,
+    "prev": 15,
+    "asOf": "2026-12-02T07:15:00Z",
+    "rationale": "Down 1 to 14 — the bond market re-tightened: 10y back above 5% (5.06%, +13 bp) and 2y 4.84% (+10 bp) after a hot JOLTS (7.74M) with Brent +4.8% to ~$95 on Hormuz mines; ETFs bled a 10th straight day (−$314.4M, IBIT −398.4) and BTC failed at 61.5k, still RMI SELL and 16% under the 200D; offsets: HY OAS eased to 3.60%, MACD bull cross still building (hist +462 live), MSTR +7.3% post-MSCI and 55% of supply at a loss (Glassnode bottom zone).",
     "history": [
       {
         "date": "2026-11-08",
@@ -362,121 +363,125 @@
       {
         "date": "2026-12-01",
         "score": 15
+      },
+      {
+        "date": "2026-12-02",
+        "score": 14
       }
     ],
     "factors": [
       {
         "category": "Macro / Cost of Money",
         "factor": "UST 10y",
-        "state": "4.93% (30 Nov close, −1 bp); 30y 5.31%",
+        "state": "5.06% (1 Dec close, +13 bp) — back above 5%; 30y 5.41%",
         "impact": "negative"
       },
       {
         "category": "Macro / Cost of Money",
         "factor": "2y / curve",
-        "state": "2y 4.74% (+5 bp), 2s10s +19 bp — front end repricing hikes",
+        "state": "2y 4.84% (+10 bp), 2s10s +22 bp — bear-steepening after JOLTS",
         "impact": "negative"
       },
       {
         "category": "Macro / Cost of Money",
         "factor": "Credit spreads",
-        "state": "HY OAS 3.68% (27 Nov FRED), from 3.77%; still > 3.20% mid-Nov",
+        "state": "HY OAS 3.60% (30 Nov FRED), from 3.68% — 2nd day tighter",
         "impact": "neutral"
       },
       {
         "category": "Macro / Cost of Money",
         "factor": "Fed path",
-        "state": "Dec 25bp hike 98.9% (CME 30 Nov); Jan 2nd hike ~58–66%; FOMC 9 Dec",
+        "state": "Dec 25bp hike 88.9% (CME 1 Dec); Jan cum. 50bp 64.7%; FOMC 9 Dec",
         "impact": "negative"
       },
       {
         "category": "Macro / Cost of Money",
         "factor": "Oil",
-        "state": "Brent ~$92.3 (+2% Tue) on Hormuz attacks; Mon settle $90.44",
-        "impact": "neutral"
+        "state": "Brent ~$95.7 (+0.9%) after +4.8% Tue to $94.79; tankers hitting Hormuz mines",
+        "impact": "negative"
       },
       {
         "category": "Flows & Positioning",
         "factor": "Spot BTC ETFs",
-        "state": "Mon −$423.5M (IBIT −410.0, ARKB −13.5); 9 red days; Nov −$6.20B record",
+        "state": "Tue −$314.4M (IBIT −398.4; GBTC +41.9, BTC +33.9, FBTC +21.0); 10 red days",
         "impact": "negative"
       },
       {
         "category": "Flows & Positioning",
         "factor": "Strategy / treasuries",
-        "state": "+1,195 BTC at $59,842; 852,500 BTC avg $75,424; MSCI exit done (MSTR $79.55)",
+        "state": "852,500 BTC avg $75,424 (no new 8-K); MSTR $85.39 (+7.3%) post-MSCI",
         "impact": "positive"
       },
       {
         "category": "Flows & Positioning",
-        "factor": "Whales / bids",
-        "state": "Glassnode: largest bid wall since Jul at 50–56k; 100–10k BTC cohorts accumulating",
+        "factor": "On-chain / holders",
+        "state": "Glassnode: 55% of supply at a loss (bottom zone); ~1.4M BTC cost basis 57–61.5k",
         "impact": "positive"
       },
       {
         "category": "Flows & Positioning",
         "factor": "Leverage",
-        "state": "Binance OI 104.8k BTC (+4.3%), CoinGlass OI $43.5B (+4.1%) = new longs; L/S 2.81",
-        "impact": "negative"
+        "state": "Binance OI 102.4k BTC (−3.4% from 1 Dec open); CG OI $43.08B (−0.9%); L/S 2.63",
+        "impact": "neutral"
       },
       {
         "category": "Flows & Positioning",
         "factor": "Funding / liqs",
-        "state": "Funding +0.0078% (CG); 24h liqs $129.7M, 57% longs",
+        "state": "Funding +0.0041% (CG), Binance +0.0025%; 24h liqs $86.3M, 56% shorts",
         "impact": "neutral"
       },
       {
         "category": "Market Structure & Sentiment",
         "factor": "Trend",
-        "state": "RMI SELL since 15 Oct (RMI 30.3, line 63,626); under EMA12/21",
+        "state": "RMI SELL since 15 Oct (RMI 30.6, line 62,942); under EMA12/21",
         "impact": "negative"
       },
       {
         "category": "Market Structure & Sentiment",
         "factor": "MACD",
-        "state": "Bull cross strengthening; hist +300 close, +436 live",
+        "state": "Bull cross building; hist +378 close, +462 live; undone only < ~52.7k",
         "impact": "positive"
       },
       {
         "category": "Market Structure & Sentiment",
         "factor": "SMA200",
-        "state": "−15.2% under 200D (71,469)",
+        "state": "−16.0% under 200D (71,373)",
         "impact": "negative"
       },
       {
         "category": "Market Structure & Sentiment",
         "factor": "Price action",
-        "state": "Mon wick 57,873 (AI-crypto scare) → 60.6k; Nov close 59,613 (−23.2%)",
+        "state": "Tue spike to 61,500 fully reversed (close 59,696); range 59.3–61.5k",
         "impact": "neutral"
       },
       {
         "category": "Market Structure & Sentiment",
         "factor": "Fear & Greed / RSI",
-        "state": "F&G 12 (from 19), RSI 33.0 — capitulation zone",
+        "state": "F&G 12 (flat), RSI 29.9 — capitulation zone",
         "impact": "neutral"
       },
       {
         "category": "Event Risk",
-        "factor": "ISM 1 Dec / NFP 4 Dec / FOMC 9 Dec",
-        "state": "ISM fcst 55.0–55.2 today; NFP fcst ~90k; hawkish tail only",
+        "factor": "ADP 2 Dec / ISM svcs 3 Dec / NFP 4 Dec / FOMC 9 Dec",
+        "state": "ADP fcst 80k (13:15 GMT); NFP fcst ~90k; hawkish tail after JOLTS beat",
         "impact": "negative"
       },
       {
         "category": "Event Risk",
-        "factor": "AI-crypto headlines",
-        "state": "Anthropic lattice-crypto finding; experts: no BTC impact, scare faded",
-        "impact": "neutral"
+        "factor": "AI / Nvidia headlines",
+        "state": "Lawmakers accuse Huang of 'willful blindness'; NQ futures ~−1% in Asia",
+        "impact": "negative"
       },
       {
         "category": "Structural",
         "factor": "AI concentration",
-        "state": "Nasdaq +1.45% Mon on AI/chips, but Nov −3.8% (worst since 2008); NVDA ~−25% Nov",
+        "state": "Nasdaq +1.31% Tue (3rd up day), NVDA $156.67 (+2.7%) — BTC not participating",
         "impact": "negative"
       },
       {
         "category": "Structural",
         "factor": "Policy",
-        "state": "No new policy print today; SBR <5% odds (prior read)",
+        "state": "Senate Banking advanced SEC nominees Johnson and Levine to full vote",
         "impact": "neutral"
       }
     ]
@@ -642,7 +647,7 @@
       "id": "msci-mstr-2026-11-30",
       "title": "MSCI removes Strategy (MSTR)",
       "time": "2026-11-30T21:00:00Z",
-      "note": "Result: deletion executed at 30 Nov close; MSTR closed $79.55 (−2.5%)"
+      "note": "Result: deletion executed at 30 Nov close; MSTR closed $79.55 (−2.5%); MSTR +7.34% to $85.39 on 1 Dec"
     },
     {
       "id": "anthropic-lattice-2026-11-30",
@@ -660,19 +665,19 @@
       "id": "ism-jolts-2026-12-01",
       "title": "US ISM Manufacturing PMI + JOLTS",
       "time": "2026-12-01T15:00:00Z",
-      "note": "ISM fcst 55.0–55.2, prior 55.5; prices paid prior 75.2; JOLTS fcst 7.45–7.49M, prior 7.52M (Investing.com/TD)"
+      "note": "Result: ISM 55.4 (fcst 55.0, prior 55.5), prices paid 70.2 (from 75.2), employment 54.2; JOLTS Oct 7.739M (fcst 7.45M) — highest since May 2024; 10y +13 bp to 5.06% (ISM/BLS/CNBC)"
     },
     {
       "id": "adp-2026-12-02",
       "title": "US ADP employment",
       "time": "2026-12-02T13:15:00Z",
-      "note": "Prior 86K (Helious)"
+      "note": "Fcst 80K, prior 86K (Investing.com/1trader)"
     },
     {
       "id": "ism-services-2026-12-03",
       "title": "US ISM Services PMI",
       "time": "2026-12-03T15:00:00Z",
-      "note": "Fcst 54.5, prior 54.5 (Helious)"
+      "note": "Fcst 54.6, prior 54.5 (HuaYu/consensus)"
     },
     {
       "id": "huang-senate-2026-12-03",
@@ -696,7 +701,7 @@
       "id": "fomc-2026-12-09",
       "title": "FOMC decision + dot plot",
       "time": "2026-12-09T19:00:00Z",
-      "note": "Dec 25bp hike 98.9% (CME FedWatch 30 Nov); Jan cumulative 50bp 65.9%"
+      "note": "Dec 25bp hike 88.9%, hold 11.1% (CME FedWatch 1 Dec); Jan cumulative 50bp 64.7%"
     }
   ]
 }
