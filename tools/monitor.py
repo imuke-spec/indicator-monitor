@@ -57,6 +57,8 @@ def atr(candles, period=14):
 
 def frame_analysis(symbol, interval):
     raw=get_json("/api/v3/klines?symbol="+symbol+"&interval="+interval+"&limit=260")
+    # Exclude the currently forming candle: scores are based on closed candles only.
+    raw=raw[:-1]
     candles=[{"time":int(x[0]//1000),"open":float(x[1]),"high":float(x[2]),"low":float(x[3]),"close":float(x[4]),"volume":float(x[5])} for x in raw]
     closes=[c["close"] for c in candles]
     e12,e21=ema(closes,12),ema(closes,21)
