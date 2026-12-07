@@ -7,7 +7,7 @@
     "calendar": "Extra events merged with the hard-coded list: [{ id, title, time (ISO-8601), note? }].",
     "confidence": "{ score: number 0-100, prev?: previous score, asOf: ISO-8601 timestamp, rationale?: string, history?: [{ date: 'YYYY-MM-DD', score: number }], factors?: [{ category: string, factor: string, state: string, impact: 'positive'|'negative'|'neutral' }] }. Backward compatible: omit the field or omit factors on older files. The page renders the dial and factor table from this object only (no live API)."
   },
-  "asOf": "2026-12-06T07:05:00Z",
+  "asOf": "2026-12-07T07:05:00Z",
   "macro": {
     "us2y": {
       "value": 4.8,
@@ -270,10 +270,10 @@
   },
   "strategyAvgCost": 75424,
   "confidence": {
-    "score": 7,
-    "prev": 6,
-    "asOf": "2026-12-06T07:05:00Z",
-    "rationale": "Capitulation tape (F&G 8, RSI 14) with liqs cooling 71%, but every trend signal is sell, ETFs bleeding and a hike plus CPI land midweek — bounce-watch only, no conviction.",
+    "score": 9,
+    "prev": 7,
+    "asOf": "2026-12-07T07:05:00Z",
+    "rationale": "Oversold bounce off 40.8k with F&G 6 and negative funding, but every trend signal is sell, ETFs still bleeding and a Fed hike plus CPI land midweek with the 10y at 5% — bounce-trade only, no investment conviction.",
     "history": [
       {
         "date": "2026-11-08",
@@ -386,98 +386,90 @@
       {
         "date": "2026-12-06",
         "score": 7
+      },
+      {
+        "date": "2026-12-07",
+        "score": 9
       }
     ],
     "factors": [
       {
         "category": "Macro / Cost of Money",
         "factor": "UST 10y",
-        "state": "5.02% (4 Dec close, weekend no print) — still ~5%",
+        "state": "5.02% (4 Dec close) — still ≥5%",
         "impact": "negative"
       },
       {
         "category": "Macro / Cost of Money",
-        "factor": "2y / curve",
-        "state": "2y 4.80%, 2s10s +22 bp",
-        "impact": "neutral"
+        "factor": "2y / Fed path",
+        "state": "2y 4.80%; 25 bp hike to 4.00–4.25% priced for Wed 9 Dec",
+        "impact": "negative"
       },
       {
         "category": "Macro / Cost of Money",
-        "factor": "Credit spreads",
-        "state": "HY OAS 3.48% (3 Dec FRED) — credit calm",
+        "factor": "HY credit spread",
+        "state": "HY OAS 3.48% (3 Dec) — tight, no credit stress",
+        "impact": "neutral"
+      },
+      {
+        "category": "Flows & Positioning",
+        "factor": "US spot BTC ETFs",
+        "state": "Fri 4 Dec −$535.7M; 2 big red days after one green",
+        "impact": "negative"
+      },
+      {
+        "category": "Flows & Positioning",
+        "factor": "Funding / OI",
+        "state": "OKX perp funding −0.013%, shorts paying; OI 33.9k BTC",
         "impact": "positive"
       },
       {
-        "category": "Macro / Cost of Money",
-        "factor": "Fed path",
-        "state": "9 Dec 25 bp hike 94.6% (CME), 50 bp 5.4%; Jan hike ~57%",
-        "impact": "negative"
-      },
-      {
         "category": "Flows & Positioning",
-        "factor": "Spot BTC ETFs",
-        "state": "Fri −$535.7M (IBIT −528.4); Dec MTD −$1.38B",
+        "factor": "Strategy cost basis",
+        "state": "Avg $75,424 — BTC ~36% under it",
         "impact": "negative"
-      },
-      {
-        "category": "Flows & Positioning",
-        "factor": "Treasuries / forced sellers",
-        "state": "Strategy ~42% under $75,424 avg",
-        "impact": "negative"
-      },
-      {
-        "category": "Flows & Positioning",
-        "factor": "Leverage / liqs",
-        "state": "24h BTC liqs $519M (308 L / 210 S), −71% d/d (Blockmetric); HL funding flat",
-        "impact": "neutral"
       },
       {
         "category": "Market Structure & Sentiment",
         "factor": "Trend",
-        "state": "RMI SELL since 15 Oct (RMI 18.0, line 57,124); EMA12 53,396 < EMA21 57,646",
+        "state": "RMI sell, EMA12<21, 32% under SMA200, death cross",
         "impact": "negative"
       },
       {
         "category": "Market Structure & Sentiment",
-        "factor": "MACD",
-        "state": "−6,137 / sig −4,855, hist −1,282 widening",
-        "impact": "negative"
-      },
-      {
-        "category": "Market Structure & Sentiment",
-        "factor": "SMA50 / SMA200",
-        "state": "Death cross (SMA50 69,173 < SMA200 70,750); −38% under 200D",
-        "impact": "negative"
-      },
-      {
-        "category": "Market Structure & Sentiment",
-        "factor": "Price action",
-        "state": "New low 40,833 Sat; holding 43–44k, 45.5–45.9k resistance",
-        "impact": "negative"
-      },
-      {
-        "category": "Market Structure & Sentiment",
-        "factor": "Fear & Greed / RSI",
-        "state": "F&G 8, RSI 14.1 — extreme capitulation",
+        "factor": "Momentum",
+        "state": "MACD hist shrinking (−1,115 → −896); RSI 27.7 off 14",
         "impact": "neutral"
       },
       {
+        "category": "Market Structure & Sentiment",
+        "factor": "Sentiment",
+        "state": "F&G 6 Extreme Fear — capitulation reading",
+        "impact": "positive"
+      },
+      {
         "category": "Event Risk",
-        "factor": "Weekly close tonight, FOMC 9 Dec, CPI 10 Dec",
-        "state": "Week open 60,013 → ~−27% candle; hike priced; CPI 13:30 GMT Thu",
+        "factor": "FOMC + dots",
+        "state": "Wed 9 Dec 19:00 GMT, Warsh 19:30 — 2027 dots the risk",
         "impact": "negative"
+      },
+      {
+        "category": "Event Risk",
+        "factor": "US CPI (Nov)",
+        "state": "Thu 10 Dec 13:30 GMT, est ~3.7% y/y",
+        "impact": "neutral"
+      },
+      {
+        "category": "Structural",
+        "factor": "Quantum / AI-crypto scare",
+        "state": "OpenAI/Anthropic: no immediate risk; NSA curbs mooted",
+        "impact": "neutral"
       },
       {
         "category": "Structural",
         "factor": "AI concentration",
-        "state": "AI-led equity rout last week; crypto trading with it as high beta",
+        "state": "Fri Nasdaq −2.37% on OpenAI revenue miss; AI-led equity risk",
         "impact": "negative"
-      },
-      {
-        "category": "Structural",
-        "factor": "Diversification",
-        "state": "Gold took the haven bid; BTC not acting as hedge",
-        "impact": "neutral"
       }
     ]
   },
@@ -702,7 +694,7 @@
       "id": "weekly-close-2026-12-06",
       "title": "BTC weekly close",
       "time": "2026-12-06T23:59:00Z",
-      "note": "Week open 60,013; Sat close 43,079 (new low 40,833) — ~−27% week at 43.8k Sun am"
+      "note": "Result: closed 46,429 (O 60,013 H 61,500 L 40,833, −22.6%); worst week since Jun 2022, 9th straight red week"
     },
     {
       "id": "mstr-8k-2026-12-07",
