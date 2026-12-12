@@ -7,23 +7,23 @@
     "calendar": "Extra events merged with the hard-coded list: [{ id, title, time (ISO-8601), note? }].",
     "confidence": "{ score: number 0-100, prev?: previous score, asOf: ISO-8601 timestamp, rationale?: string, history?: [{ date: 'YYYY-MM-DD', score: number }], factors?: [{ category: string, factor: string, state: string, impact: 'positive'|'negative'|'neutral' }] }. Backward compatible: omit the field or omit factors on older files. The page renders the dial and factor table from this object only (no live API)."
   },
-  "asOf": "2026-12-11T07:00:00Z",
+  "asOf": "2026-12-12T07:00:00Z",
   "macro": {
     "us2y": {
-      "value": 4.78,
-      "asOf": "2026-12-10",
+      "value": 4.74,
+      "asOf": "2026-12-11",
       "source": "US Treasury daily par yield curve",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
     },
     "us10y": {
-      "value": 4.93,
-      "asOf": "2026-12-10",
+      "value": 4.88,
+      "asOf": "2026-12-11",
       "source": "US Treasury daily par yield curve",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
     },
     "hyCredit": {
-      "value": 3.65,
-      "asOf": "2026-12-09",
+      "value": 3.76,
+      "asOf": "2026-12-10",
       "source": "ICE BofA HY OAS",
       "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
     }
@@ -32,9 +32,23 @@
     "source": "Farside",
     "url": "https://farside.co.uk/btc/",
     "altUrl": "https://sosovalue.com/assets/etf/us-btc-spot",
-    "latestDate": "2026-12-09",
+    "latestDate": "2026-12-11",
     "unit": "USD millions",
     "days": [
+      {
+        "date": "2026-12-11",
+        "total": -197.2,
+        "IBIT": -75.8,
+        "FBTC": -121.4,
+        "note": "Coin365 S×NAV estimate (Farside 403); other funds not itemised"
+      },
+      {
+        "date": "2026-12-10",
+        "total": -40.8,
+        "IBIT": 40.8,
+        "FBTC": -41.2,
+        "note": "Coin365 S×NAV estimate (Farside 403); other funds not itemised; CPI day"
+      },
       {
         "date": "2026-12-09",
         "total": 177.11,
@@ -235,53 +249,16 @@
         "MSBT": 0,
         "GBTC": 0,
         "BTC": -61.1
-      },
-      {
-        "date": "2026-11-20",
-        "total": -669.2,
-        "IBIT": -544.7,
-        "FBTC": -72.4,
-        "BITB": -7,
-        "ARKB": 0,
-        "BTCO": 0,
-        "EZBC": -1.7,
-        "BRRR": 0,
-        "HODL": 0,
-        "BTCW": 0,
-        "MSBT": 2.3,
-        "GBTC": -32.8,
-        "BTC": -12.9,
-        "note": "Revised: IBIT -544.7 (record) per Farside/SoSoValue, 24 Nov"
-      },
-      {
-        "date": "2026-11-19",
-        "total": -582.3,
-        "IBIT": -541.1,
-        "FBTC": -45.9,
-        "BITB": 0,
-        "ARKB": -31.3,
-        "BTCO": 0,
-        "EZBC": 0,
-        "BRRR": 0,
-        "HODL": 0,
-        "BTCW": 0.3,
-        "MSBT": 49.6,
-        "GBTC": -13.9,
-        "BTC": 0
       }
     ]
   },
   "strategyAvgCost": 75409,
   "confidence": {
-    "score": 10,
-    "prev": 12,
-    "asOf": "2026-12-11T07:00:00Z",
-    "rationale": "Fresh low at 46.4k after FOMC-high rejection, long liqs, RMI sell, widening HY spreads; only ETF bids and extreme fear offset.",
+    "score": 13,
+    "prev": 10,
+    "asOf": "2026-12-12T07:00:00Z",
+    "rationale": "MACD bull cross forming on today's candle and yields eased, but RMI sell, 32% under SMA200, two red ETF days and HY OAS jump to 3.76% cap conviction.",
     "history": [
-      {
-        "date": "2026-11-11",
-        "score": 20
-      },
       {
         "date": "2026-11-12",
         "score": 18
@@ -397,79 +374,77 @@
       {
         "date": "2026-12-11",
         "score": 10
+      },
+      {
+        "date": "2026-12-12",
+        "score": 13
       }
     ],
     "factors": [
       {
         "category": "Macro / Cost of Money",
         "factor": "Fed path",
-        "state": "Hiked to 4.00-4.25%, more hikes flagged for 2027",
+        "state": "4.00-4.25% after Dec hike; dots signal 2 more",
         "impact": "negative"
       },
       {
         "category": "Macro / Cost of Money",
         "factor": "Treasury yields",
-        "state": "10y 4.93% / 2y 4.78%, flat after in-line CPI",
+        "state": "10y 4.88% / 2y 4.74%, eased ~5bp Fri",
         "impact": "neutral"
       },
       {
         "category": "Macro / Cost of Money",
         "factor": "Credit spreads",
-        "state": "HY OAS 3.65%, widening from 3.55% (4 Dec)",
+        "state": "HY OAS 3.76%, +11bp in a day, widest this month",
         "impact": "negative"
-      },
-      {
-        "category": "Macro / Cost of Money",
-        "factor": "Inflation",
-        "state": "Nov CPI 3.7% y/y, core 2.9%, in line",
-        "impact": "neutral"
       },
       {
         "category": "Flows & Positioning",
         "factor": "Spot BTC ETFs",
-        "state": "+$177.1M Tue 9 Dec, 3 green days; 10 Dec not printed",
-        "impact": "positive"
+        "state": "−$40.8M (10 Dec), −$197.2M (11 Dec) est.; FBTC led out",
+        "impact": "negative"
       },
       {
         "category": "Flows & Positioning",
         "factor": "Strategy",
-        "state": "Avg cost $75,409, BTC ~38% under it",
+        "state": "Avg cost $75,409, BTC ~37% under it",
         "impact": "neutral"
       },
       {
         "category": "Flows & Positioning",
         "factor": "Derivatives",
-        "state": "24h liqs $411M, 77% longs; HL OI $2.0B, funding flat",
-        "impact": "negative"
+        "state": "OKX OI $1.54B, funding flat/slightly negative",
+        "impact": "neutral"
       },
       {
         "category": "Market Structure & Sentiment",
         "factor": "Trend",
-        "state": "RMI sell, 33% under SMA200, new low 46.4k",
+        "state": "RMI sell, 32% under SMA200, EMA12 < EMA21",
         "impact": "negative"
       },
       {
         "category": "Market Structure & Sentiment",
         "factor": "Momentum",
-        "state": "MACD hist -125, shrinking, no cross",
-        "impact": "neutral"
+        "state": "MACD hist +52, bull cross on unclosed candle",
+        "impact": "positive"
       },
       {
         "category": "Market Structure & Sentiment",
         "factor": "Fear & Greed",
-        "state": "5, extreme fear (contrarian)",
+        "state": "7, extreme fear (contrarian)",
         "impact": "neutral"
       },
       {
         "category": "Event Risk",
-        "factor": "Leverage products",
-        "state": "3x BTC ETF (BITH) launched 10 Dec",
+        "factor": "Next week",
+        "state": "G20 Trump–Xi, US PPI/retail, BoE/ECB/BoJ, quad witching",
         "impact": "negative"
       },
       {
         "category": "Structural",
         "factor": "AI concentration",
-        "state": "Equity risk tied to AI megacaps; BTC trades as high-beta tech",
+        "state": "US chip/AI curbs vs China; BTC trades as high-beta tech",
         "impact": "negative"
       }
     ]
@@ -714,6 +689,42 @@
       "title": "US CPI (Nov)",
       "time": "2026-12-10T13:30:00Z",
       "note": "Result: -0.1% m/m, 3.7% y/y; core +0.2% m/m, 2.9% y/y, all in line; BTC spiked ~48.8k then faded (CoinDesk)"
+    },
+    {
+      "id": "weekly-close-2026-12-13",
+      "title": "BTC weekly close",
+      "time": "2026-12-13T23:59:00Z",
+      "note": "Watch 45.6k (11 Dec low) / 50k reclaim"
+    },
+    {
+      "id": "g20-trump-xi-2026-12-14",
+      "title": "G20 Miami: Trump–Xi meeting (14–15 Dec)",
+      "time": "2026-12-14T15:00:00Z",
+      "note": "Busan trade truce expires 10 Jan 2027; rare earths/chips (Newsquawk)"
+    },
+    {
+      "id": "us-ppi-2026-12-15",
+      "title": "US PPI (Nov) + NY Fed Manufacturing",
+      "time": "2026-12-15T13:30:00Z",
+      "note": "Newsquawk week ahead"
+    },
+    {
+      "id": "us-retail-2026-12-16",
+      "title": "US retail sales (Nov) + flash PMIs + industrial production",
+      "time": "2026-12-16T13:30:00Z",
+      "note": "Newsquawk week ahead"
+    },
+    {
+      "id": "boe-ecb-2026-12-17",
+      "title": "BoE + ECB policy decisions; US Philly Fed",
+      "time": "2026-12-17T12:00:00Z",
+      "note": "ECB 13:15 GMT; Philly Fed 13:30 GMT (Newsquawk)"
+    },
+    {
+      "id": "boj-2026-12-18",
+      "title": "BoJ policy decision; US quad witching; UMich final",
+      "time": "2026-12-18T03:00:00Z",
+      "note": "BoJ time approximate (Newsquawk)"
     }
   ]
 }
