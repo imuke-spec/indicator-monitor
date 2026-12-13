@@ -7,7 +7,7 @@
     "calendar": "Extra events merged with the hard-coded list: [{ id, title, time (ISO-8601), note? }].",
     "confidence": "{ score: number 0-100, prev?: previous score, asOf: ISO-8601 timestamp, rationale?: string, history?: [{ date: 'YYYY-MM-DD', score: number }], factors?: [{ category: string, factor: string, state: string, impact: 'positive'|'negative'|'neutral' }] }. Backward compatible: omit the field or omit factors on older files. The page renders the dial and factor table from this object only (no live API)."
   },
-  "asOf": "2026-12-12T07:00:00Z",
+  "asOf": "2026-12-13T07:00:00Z",
   "macro": {
     "us2y": {
       "value": 4.74,
@@ -254,15 +254,11 @@
   },
   "strategyAvgCost": 75409,
   "confidence": {
-    "score": 13,
-    "prev": 10,
-    "asOf": "2026-12-12T07:00:00Z",
-    "rationale": "MACD bull cross forming on today's candle and yields eased, but RMI sell, 32% under SMA200, two red ETF days and HY OAS jump to 3.76% cap conviction.",
+    "score": 15,
+    "prev": 13,
+    "asOf": "2026-12-13T07:00:00Z",
+    "rationale": "MACD bull cross confirmed on the 12 Dec close and price is holding 48k, but RMI sell, 30.6% under SMA200, two red ETF days and wide HY spreads keep conviction low.",
     "history": [
-      {
-        "date": "2026-11-12",
-        "score": 18
-      },
       {
         "date": "2026-11-13",
         "score": 13
@@ -378,6 +374,10 @@
       {
         "date": "2026-12-12",
         "score": 13
+      },
+      {
+        "date": "2026-12-13",
+        "score": 15
       }
     ],
     "factors": [
@@ -390,43 +390,43 @@
       {
         "category": "Macro / Cost of Money",
         "factor": "Treasury yields",
-        "state": "10y 4.88% / 2y 4.74%, eased ~5bp Fri",
+        "state": "10y 4.88% / 2y 4.74% (11 Dec), curve +14bp",
         "impact": "neutral"
       },
       {
         "category": "Macro / Cost of Money",
         "factor": "Credit spreads",
-        "state": "HY OAS 3.76%, +11bp in a day, widest this month",
+        "state": "HY OAS 3.76% (10 Dec), widest this month",
         "impact": "negative"
       },
       {
         "category": "Flows & Positioning",
         "factor": "Spot BTC ETFs",
-        "state": "−$40.8M (10 Dec), −$197.2M (11 Dec) est.; FBTC led out",
+        "state": "Two red days: −$40.8M (10 Dec), −$197.2M (11 Dec) est.",
         "impact": "negative"
       },
       {
         "category": "Flows & Positioning",
         "factor": "Strategy",
-        "state": "Avg cost $75,409, BTC ~37% under it",
+        "state": "Avg cost $75,409, BTC ~36% under it",
         "impact": "neutral"
       },
       {
         "category": "Flows & Positioning",
         "factor": "Derivatives",
-        "state": "OKX OI $1.54B, funding flat/slightly negative",
+        "state": "OKX OI $1.58B, funding slightly negative",
         "impact": "neutral"
       },
       {
         "category": "Market Structure & Sentiment",
         "factor": "Trend",
-        "state": "RMI sell, 32% under SMA200, EMA12 < EMA21",
+        "state": "RMI sell, 30.6% under SMA200, EMA12 < EMA21",
         "impact": "negative"
       },
       {
         "category": "Market Structure & Sentiment",
         "factor": "Momentum",
-        "state": "MACD hist +52, bull cross on unclosed candle",
+        "state": "MACD bull cross confirmed on 12 Dec close, hist +263",
         "impact": "positive"
       },
       {
@@ -440,6 +440,12 @@
         "factor": "Next week",
         "state": "G20 Trump–Xi, US PPI/retail, BoE/ECB/BoJ, quad witching",
         "impact": "negative"
+      },
+      {
+        "category": "Structural",
+        "factor": "Quantum migration",
+        "state": "$30B+ BTC moved off exposed-key addresses in ~1 wk (Chainalysis)",
+        "impact": "neutral"
       },
       {
         "category": "Structural",
@@ -694,7 +700,7 @@
       "id": "weekly-close-2026-12-13",
       "title": "BTC weekly close",
       "time": "2026-12-13T23:59:00Z",
-      "note": "Watch 45.6k (11 Dec low) / 50k reclaim"
+      "note": "Watch 45.6k (11 Dec low) / 50k reclaim; 51.1k = 7d high; MACD bull cross confirmed 12 Dec"
     },
     {
       "id": "g20-trump-xi-2026-12-14",
