@@ -7,7 +7,7 @@
     "calendar": "Extra events merged with the hard-coded list: [{ id, title, time (ISO-8601), note? }].",
     "confidence": "{ score: number 0-100, prev?: previous score, asOf: ISO-8601 timestamp, rationale?: string, history?: [{ date: 'YYYY-MM-DD', score: number }], factors?: [{ category: string, factor: string, state: string, impact: 'positive'|'negative'|'neutral' }] }. Backward compatible: omit the field or omit factors on older files. The page renders the dial and factor table from this object only (no live API)."
   },
-  "asOf": "2026-12-13T07:00:00Z",
+  "asOf": "2026-12-14T07:00:00Z",
   "macro": {
     "us2y": {
       "value": 4.74,
@@ -255,14 +255,10 @@
   "strategyAvgCost": 75409,
   "confidence": {
     "score": 15,
-    "prev": 13,
-    "asOf": "2026-12-13T07:00:00Z",
-    "rationale": "MACD bull cross confirmed on the 12 Dec close and price is holding 48k, but RMI sell, 30.6% under SMA200, two red ETF days and wide HY spreads keep conviction low.",
+    "prev": 15,
+    "asOf": "2026-12-14T07:00:00Z",
+    "rationale": "Bear trend intact (RMI sell, 32% under SMA200) and F&G 6; MACD bull cross building is the only positive, so no conviction yet.",
     "history": [
-      {
-        "date": "2026-11-13",
-        "score": 13
-      },
       {
         "date": "2026-11-14",
         "score": 11
@@ -378,6 +374,10 @@
       {
         "date": "2026-12-13",
         "score": 15
+      },
+      {
+        "date": "2026-12-14",
+        "score": 15
       }
     ],
     "factors": [
@@ -402,55 +402,55 @@
       {
         "category": "Flows & Positioning",
         "factor": "Spot BTC ETFs",
-        "state": "Two red days: −$40.8M (10 Dec), −$197.2M (11 Dec) est.",
+        "state": "Last print −$197.2M (11 Dec est.), second red day",
         "impact": "negative"
       },
       {
         "category": "Flows & Positioning",
         "factor": "Strategy",
-        "state": "Avg cost $75,409, BTC ~36% under it",
+        "state": "Avg cost $75,409, BTC ~37% under it",
         "impact": "neutral"
       },
       {
         "category": "Flows & Positioning",
         "factor": "Derivatives",
-        "state": "OKX OI $1.58B, funding slightly negative",
+        "state": "OKX OI $1.52B (down from $1.58B), funding flat",
         "impact": "neutral"
       },
       {
         "category": "Market Structure & Sentiment",
         "factor": "Trend",
-        "state": "RMI sell, 30.6% under SMA200, EMA12 < EMA21",
+        "state": "RMI sell, 31.7% under SMA200, EMA12 < EMA21",
         "impact": "negative"
       },
       {
         "category": "Market Structure & Sentiment",
         "factor": "Momentum",
-        "state": "MACD bull cross confirmed on 12 Dec close, hist +263",
+        "state": "MACD bull cross holding, hist rising to +342",
         "impact": "positive"
       },
       {
         "category": "Market Structure & Sentiment",
         "factor": "Fear & Greed",
-        "state": "7, extreme fear (contrarian)",
+        "state": "6, extreme fear (contrarian)",
         "impact": "neutral"
       },
       {
         "category": "Event Risk",
-        "factor": "Next week",
-        "state": "G20 Trump–Xi, US PPI/retail, BoE/ECB/BoJ, quad witching",
+        "factor": "This week",
+        "state": "G20 Trump–Xi today, PPI Tue, retail Wed, ECB/BoE Thu, BoJ Fri",
         "impact": "negative"
       },
       {
         "category": "Structural",
         "factor": "Quantum migration",
-        "state": "$30B+ BTC moved off exposed-key addresses in ~1 wk (Chainalysis)",
+        "state": "$30B+ moved off exposed keys; devs' PQ proposal due end-Jan",
         "impact": "neutral"
       },
       {
         "category": "Structural",
         "factor": "AI concentration",
-        "state": "US chip/AI curbs vs China; BTC trades as high-beta tech",
+        "state": "AI/encryption fears; BTC trades as high-beta tech",
         "impact": "negative"
       }
     ]
