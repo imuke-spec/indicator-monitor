@@ -7,23 +7,23 @@
     "calendar": "Extra events merged with the hard-coded list: [{ id, title, time (ISO-8601), note? }].",
     "confidence": "{ score: number 0-100, prev?: previous score, asOf: ISO-8601 timestamp, rationale?: string, history?: [{ date: 'YYYY-MM-DD', score: number }], factors?: [{ category: string, factor: string, state: string, impact: 'positive'|'negative'|'neutral' }] }. Backward compatible: omit the field or omit factors on older files. The page renders the dial and factor table from this object only (no live API)."
   },
-  "asOf": "2026-12-15T07:00:00Z",
+  "asOf": "2026-12-24T07:00:00Z",
   "macro": {
     "us2y": {
-      "value": 4.72,
-      "asOf": "2026-12-14",
+      "value": 4.86,
+      "asOf": "2026-12-23",
       "source": "US Treasury daily par yield curve",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
     },
     "us10y": {
-      "value": 4.86,
-      "asOf": "2026-12-14",
+      "value": 5.03,
+      "asOf": "2026-12-23",
       "source": "US Treasury daily par yield curve",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
     },
     "hyCredit": {
-      "value": 3.8,
-      "asOf": "2026-12-11",
+      "value": 3.58,
+      "asOf": "2026-12-22",
       "source": "ICE BofA HY OAS",
       "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
     }
@@ -32,84 +32,134 @@
     "source": "Farside",
     "url": "https://farside.co.uk/btc/",
     "altUrl": "https://sosovalue.com/assets/etf/us-btc-spot",
-    "latestDate": "2026-12-14",
+    "latestDate": "2026-12-23",
     "unit": "USD millions",
     "days": [
       {
+        "date": "2026-12-23",
+        "total": 19.8,
+        "IBIT": 58.7,
+        "FBTC": 5.1,
+        "BITB": 3.3,
+        "ARKB": -8.6,
+        "GBTC": -39.2,
+        "others": 0.5,
+        "note": "Farside; TBIT mapped to ARKB; others = BTCO/EZBC/BRRR/HODL/BTCW/BTC"
+      },
+      {
+        "date": "2026-12-22",
+        "total": -77.3,
+        "IBIT": 8.3,
+        "FBTC": -4,
+        "BITB": -45,
+        "ARKB": -30.5,
+        "MSBT": 7.2,
+        "others": -13.3,
+        "note": "Farside; TBIT mapped to ARKB; others = BTCO/EZBC/BRRR/HODL/BTCW/BTC"
+      },
+      {
+        "date": "2026-12-21",
+        "total": -216.6,
+        "IBIT": -102,
+        "FBTC": -100.8,
+        "BITB": 1,
+        "ARKB": -23.5,
+        "others": 8.7,
+        "note": "Farside; TBIT mapped to ARKB; others = BTCO/EZBC/BRRR/HODL/BTCW/BTC"
+      },
+      {
+        "date": "2026-12-18",
+        "total": 12.6,
+        "IBIT": 18.6,
+        "FBTC": 3,
+        "others": -9,
+        "note": "Farside; TBIT mapped to ARKB; others = BTCO/EZBC/BRRR/HODL/BTCW/BTC"
+      },
+      {
+        "date": "2026-12-17",
+        "total": -89.4,
+        "IBIT": -36.4,
+        "FBTC": -33,
+        "BITB": -7.5,
+        "MSBT": 2.6,
+        "GBTC": -62.1,
+        "others": 47,
+        "note": "Farside; TBIT mapped to ARKB; others = BTCO/EZBC/BRRR/HODL/BTCW/BTC"
+      },
+      {
+        "date": "2026-12-16",
+        "total": -281.6,
+        "IBIT": -120.8,
+        "FBTC": -137.9,
+        "GBTC": -22.9,
+        "note": "Farside; TBIT mapped to ARKB; others = BTCO/EZBC/BRRR/HODL/BTCW/BTC"
+      },
+      {
+        "date": "2026-12-15",
+        "total": -250.8,
+        "IBIT": -140.7,
+        "FBTC": -111.4,
+        "others": 1.3,
+        "note": "Farside; TBIT mapped to ARKB; others = BTCO/EZBC/BRRR/HODL/BTCW/BTC"
+      },
+      {
         "date": "2026-12-14",
-        "total": -289.0,
+        "total": -293.2,
         "IBIT": -153.9,
         "FBTC": -115.4,
-        "GBTC": -48.0,
-        "MSBT": -5.6,
         "BITB": -3.3,
+        "ARKB": -4.2,
+        "MSBT": -5.6,
+        "GBTC": -48,
         "others": 37.2,
-        "note": "Farside via Coinness/MABOnChain; others = Grayscale Mini BTC +37.2; ARKB (ticker TBIT from 15 Dec) not reported"
+        "note": "Farside; TBIT mapped to ARKB; others = BTCO/EZBC/BRRR/HODL/BTCW/BTC"
       },
       {
         "date": "2026-12-11",
         "total": -197.2,
         "IBIT": -75.8,
         "FBTC": -121.4,
-        "note": "Coin365 S×NAV estimate (Farside 403); other funds not itemised"
+        "note": "Farside; TBIT mapped to ARKB; others = BTCO/EZBC/BRRR/HODL/BTCW/BTC"
       },
       {
         "date": "2026-12-10",
         "total": -40.8,
         "IBIT": 40.8,
         "FBTC": -41.2,
-        "note": "Coin365 S×NAV estimate (Farside 403); other funds not itemised; CPI day"
+        "BITB": -8.7,
+        "MSBT": -7.7,
+        "GBTC": -31.3,
+        "others": 7.3,
+        "note": "Farside; TBIT mapped to ARKB; others = BTCO/EZBC/BRRR/HODL/BTCW/BTC"
       },
       {
         "date": "2026-12-09",
-        "total": 177.11,
-        "IBIT": 60.91,
-        "FBTC": 130.15,
-        "BITB": -6.22,
-        "ARKB": 0,
-        "BTCO": 0,
-        "EZBC": 0,
-        "BRRR": 0,
-        "HODL": -3.52,
-        "BTCW": 0,
-        "MSBT": 0,
-        "GBTC": 0,
-        "BTC": -4.21,
-        "note": "SoSoValue: 3rd straight green day; FBTC led again; FOMC hike day"
+        "total": 177.1,
+        "IBIT": 60.9,
+        "FBTC": 130.1,
+        "BITB": -6.2,
+        "others": -7.7,
+        "note": "Farside; TBIT mapped to ARKB; others = BTCO/EZBC/BRRR/HODL/BTCW/BTC"
       },
       {
         "date": "2026-12-08",
-        "total": 418,
-        "IBIT": 136,
-        "FBTC": 0,
+        "total": 418.2,
+        "IBIT": 135.9,
+        "FBTC": 298.2,
         "BITB": -1.8,
-        "ARKB": 0,
-        "BTCO": 0,
-        "EZBC": 0,
-        "BRRR": 0,
-        "HODL": 0,
-        "BTCW": 0,
-        "MSBT": 0,
         "GBTC": -11,
-        "BTC": -3.1,
-        "note": "Revised final $418M (Farside/SoSoValue via LiveBitcoinNews); IBIT +136; FBTC led but split not itemized — other fund fields from earlier partial"
+        "others": -3.1,
+        "note": "Farside; TBIT mapped to ARKB; others = BTCO/EZBC/BRRR/HODL/BTCW/BTC"
       },
       {
         "date": "2026-12-07",
         "total": 214,
         "IBIT": -119.6,
         "FBTC": 340.4,
-        "BITB": 0,
         "ARKB": 30,
-        "BTCO": 0,
-        "EZBC": 0,
-        "BRRR": 0,
-        "HODL": 3.4,
-        "BTCW": 0,
         "MSBT": -40.2,
-        "GBTC": 0,
-        "BTC": 0,
-        "note": "FBTC +340.4 led (IBIT −119.6); MSBT first outflow; 2nd green day of Dec; BTCO not yet reported"
+        "others": 3.4,
+        "note": "Farside; TBIT mapped to ARKB; others = BTCO/EZBC/BRRR/HODL/BTCW/BTC"
       },
       {
         "date": "2026-12-04",
@@ -127,137 +177,16 @@
         "GBTC": -11.3,
         "BTC": 4.3,
         "note": "Cascade day (BTC low 42,000); IBIT 99% of outflow; week -1,799.0, Dec MTD -1,375.5"
-      },
-      {
-        "date": "2026-12-03",
-        "total": -715.6,
-        "IBIT": -420.4,
-        "FBTC": -203.6,
-        "BITB": -17.8,
-        "ARKB": -4.8,
-        "BTCO": 0,
-        "EZBC": -3,
-        "BRRR": 0,
-        "HODL": 0,
-        "BTCW": 0,
-        "MSBT": 4.5,
-        "GBTC": -59.4,
-        "BTC": -11.1,
-        "note": "Quantum-scare crash day; MSBT only inflow; ex-IBIT -295.2; volume $10.85B (SoSoValue)"
-      },
-      {
-        "date": "2026-12-02",
-        "total": 190.2,
-        "IBIT": 221.5,
-        "FBTC": -16.9,
-        "BITB": -6.5,
-        "ARKB": 0,
-        "BTCO": 0,
-        "EZBC": 0,
-        "BRRR": 0,
-        "HODL": 0,
-        "BTCW": 0,
-        "MSBT": 0,
-        "GBTC": 0,
-        "BTC": -7.9,
-        "note": "First inflow in 11 sessions; ends 10-day -$4.18B streak"
-      },
-      {
-        "date": "2026-12-01",
-        "total": -314.4,
-        "IBIT": -398.4,
-        "FBTC": 21,
-        "BITB": -18,
-        "ARKB": 0,
-        "BTCO": 0,
-        "EZBC": 0,
-        "BRRR": 0,
-        "HODL": 0,
-        "BTCW": 0,
-        "MSBT": 5.2,
-        "GBTC": 41.9,
-        "BTC": 33.9,
-        "note": "10th straight outflow day; ex-IBIT +84.0"
-      },
-      {
-        "date": "2026-11-30",
-        "total": -423.5,
-        "IBIT": -410,
-        "FBTC": 0,
-        "BITB": 0,
-        "ARKB": -13.5,
-        "BTCO": 0,
-        "EZBC": 0,
-        "BRRR": 0,
-        "HODL": 0,
-        "BTCW": 0,
-        "MSBT": 0,
-        "GBTC": 0,
-        "BTC": 0,
-        "note": "9th straight outflow day; Nov total -6,203.6 (record)"
-      },
-      {
-        "date": "2026-11-27",
-        "total": -389,
-        "IBIT": -327.2,
-        "FBTC": -20.8,
-        "BITB": -12.3,
-        "ARKB": -5.7,
-        "BTCO": 0,
-        "EZBC": 0,
-        "BRRR": 0,
-        "HODL": 0,
-        "BTCW": 0,
-        "MSBT": 0,
-        "GBTC": -23,
-        "BTC": 0,
-        "note": "US half-day (Thu 26 Nov closed)"
-      },
-      {
-        "date": "2026-11-25",
-        "total": -453,
-        "IBIT": -329.7,
-        "FBTC": -6.5,
-        "BITB": -18.2,
-        "ARKB": -14.9,
-        "BTCO": 0,
-        "EZBC": 0,
-        "BRRR": 0,
-        "HODL": -9.7,
-        "BTCW": 0,
-        "MSBT": 0,
-        "GBTC": -13.9,
-        "BTC": -60.1
-      },
-      {
-        "date": "2026-11-24",
-        "total": -231.4,
-        "IBIT": -175.3,
-        "FBTC": -44,
-        "BITB": -10.3,
-        "ARKB": -15.8,
-        "BTCO": 0,
-        "EZBC": 6.9,
-        "BRRR": 0,
-        "HODL": 0,
-        "BTCW": 0,
-        "MSBT": 3.1,
-        "GBTC": 0,
-        "BTC": 4
       }
     ]
   },
-  "strategyAvgCost": 75392,
+  "strategyAvgCost": 75340,
   "confidence": {
-    "score": 12,
-    "prev": 15,
-    "asOf": "2026-12-15T07:00:00Z",
-    "rationale": "New Dec low under 44k after Fed hike + strong dollar, 3rd ETF outflow day, long flush; MACD bull cross fading, RMI sell intact.",
+    "score": 20,
+    "prev": 12,
+    "asOf": "2026-12-24T07:00:00Z",
+    "rationale": "Rebound holds above $44.5k with expanding MACD (+966), tighter HY OAS (3.58%) and small ETF inflow (+$19.8M), but 10y at 5.03%, 85% Jan hike odds, SELL RMI and tomorrow's $9.69B expiry cap conviction.",
     "history": [
-      {
-        "date": "2026-11-15",
-        "score": 10
-      },
       {
         "date": "2026-11-17",
         "score": 12
@@ -373,348 +302,100 @@
       {
         "date": "2026-12-15",
         "score": 12
+      },
+      {
+        "date": "2026-12-24",
+        "score": 20
       }
     ],
     "factors": [
       {
         "category": "Macro / Cost of Money",
-        "factor": "Fed path",
-        "state": "Hiked to 4.00-4.25% on 9 Dec; two more hikes dotted for 2027",
+        "factor": "Treasury yields",
+        "state": "10y 5.03%, 2y 4.86%, 30y 5.42% (23 Dec); 2s10s +17bps",
         "impact": "negative"
       },
       {
         "category": "Macro / Cost of Money",
-        "factor": "Treasury yields",
-        "state": "2y 4.72%, 10y 4.86%, 2s10s +14bp",
+        "factor": "Fed path / PCE",
+        "state": "Nov PCE 3.8% y/y (core 3.4%); 85% odds Jan 25bp hike",
         "impact": "negative"
       },
       {
         "category": "Macro / Cost of Money",
         "factor": "Credit spreads",
-        "state": "HY OAS 3.80%, up from 3.48% on 2 Dec",
-        "impact": "negative"
+        "state": "HY OAS 3.58% (22 Dec), down 33bps from 3.91% peak",
+        "impact": "positive"
       },
       {
         "category": "Macro / Cost of Money",
-        "factor": "US dollar",
-        "state": "DXY ~105.9, best quarter since late 2024",
+        "factor": "WTI crude oil",
+        "state": "$86.64/bbl (22 Dec), +$8.91 since 15 Dec",
         "impact": "negative"
       },
       {
         "category": "Flows & Positioning",
         "factor": "Spot BTC ETFs",
-        "state": "-$289.0M on 14 Dec, 3rd outflow day (~-$527M)",
+        "state": "+$19.8M on 23 Dec (IBIT +$58.7M, GBTC -$39.2M); -$1.18B since 14 Dec",
         "impact": "negative"
       },
       {
         "category": "Flows & Positioning",
         "factor": "Strategy",
-        "state": "+500 BTC at $47,590; avg cost $75,392",
+        "state": "+1,500 BTC at $45,551; 855k held, avg cost $75,340",
         "impact": "neutral"
       },
       {
         "category": "Flows & Positioning",
-        "factor": "Leverage",
-        "state": "OKX OI $1.43B, funding +0.008%",
+        "factor": "Derivatives / OI",
+        "state": "HL OI $2.34B, funding +0.01%/8h; $176.9M 24h liqs (50/50)",
         "impact": "neutral"
       },
       {
         "category": "Market Structure & Sentiment",
-        "factor": "Trend",
-        "state": "37% under 200D SMA; EMA12/21 overhead",
+        "factor": "Trend / RMI",
+        "state": "RMI SELL since 15 Oct (34.85); 30.5% under SMA200 ($68,561)",
         "impact": "negative"
       },
       {
         "category": "Market Structure & Sentiment",
-        "factor": "Liquidations",
-        "state": "~$334M 24h, ~95% longs",
-        "impact": "negative"
+        "factor": "Momentum",
+        "state": "MACD bull cross expanding (hist +966); above EMA12, below EMA21",
+        "impact": "positive"
       },
       {
         "category": "Market Structure & Sentiment",
         "factor": "Fear & Greed",
-        "state": "5, extreme fear (contrarian only)",
+        "state": "13, Extreme Fear (up from 5 on 15 Dec)",
         "impact": "neutral"
       },
       {
         "category": "Event Risk",
-        "factor": "US PPI (Nov)",
-        "state": "Today 13:30 GMT; hot print = more hike pricing",
-        "impact": "neutral"
+        "factor": "Options expiry",
+        "state": "~$9.69B Deribit BTC options expire tomorrow (25 Dec)",
+        "impact": "negative"
       },
       {
         "category": "Event Risk",
-        "factor": "Central banks",
-        "state": "BoE/ECB 17 Dec, BoJ + quad witching 18 Dec",
-        "impact": "neutral"
-      },
-      {
-        "category": "Event Risk",
-        "factor": "US-China",
-        "state": "Trump-Xi at G20; truce expires 10 Jan",
+        "factor": "Policy calendar",
+        "state": "Holiday thin liq; Dec FOMC minutes + 10 Jan US-China truce",
         "impact": "neutral"
       },
       {
         "category": "Structural",
         "factor": "AI concentration",
-        "state": "Equities sliding; narrow AI leadership drags risk",
+        "state": "10y >5% pressures narrow AI-led equity concentration",
         "impact": "negative"
       },
       {
         "category": "Structural",
         "factor": "Treasury buyer bid",
-        "state": "Strategy buying small (500 BTC/wk), ~42% under cost",
+        "state": "Strategy stepped up buys, still ~36.8% below cost",
         "impact": "neutral"
       }
     ]
   },
   "calendar": [
-    {
-      "id": "ppi-2026-11-13",
-      "title": "US PPI (Oct)",
-      "time": "2026-11-13T13:30:00Z",
-      "note": "Result: +0.3% m/m (est 0.4), core +0.3%, 6.5% y/y — highest since Nov 2022"
-    },
-    {
-      "id": "us-retail-2026-11-17",
-      "title": "US retail sales (Oct)",
-      "time": "2026-11-17T13:30:00Z",
-      "note": "Result: +0.2% m/m in line ($748.2bn), +6.8% y/y — 90% CI includes zero (Census)"
-    },
-    {
-      "id": "nvda-earnings-2026-11-17",
-      "title": "Nvidia Q3 earnings",
-      "time": "2026-11-17T21:20:00Z",
-      "note": "Result: rev $115.8B vs $109.1B est, EPS $2.68 vs $2.48, Q4 guide ~$130B; +4.6% after hours (CNBC/Reuters)"
-    },
-    {
-      "id": "fomc-minutes-2026-11-18",
-      "title": "FOMC minutes",
-      "time": "2026-11-18T19:00:00Z",
-      "note": "Result: hawkish — almost all saw further hikes likely; a couple open to >25bp in Dec; staff flagged AI debt concentration (CNBC)"
-    },
-    {
-      "id": "us-claims-philly-2026-11-19",
-      "title": "US jobless claims + Philly Fed (Nov)",
-      "time": "2026-11-19T13:30:00Z",
-      "note": "Result: claims 203k (est 197k), continuing 1.763M (10-wk high); Philly Fed 6.3 (est ~18–20), prices paid 58.2; yields eased (CNBC)"
-    },
-    {
-      "id": "anthropic-ipo-2026-11-19",
-      "title": "Anthropic IPO starts trading (ANT)",
-      "time": "2026-11-19T14:30:00Z",
-      "note": "Result: opened $111.50, closed $97.17 (+17% vs $83 IPO), ~$92.60 after hours; Nasdaq −2.25%, S&P −2.02% (CNBC/Yahoo)"
-    },
-    {
-      "id": "deribit-expiry-2026-11-20",
-      "title": "Deribit BTC/ETH options expiry",
-      "time": "2026-11-20T08:00:00Z",
-      "note": "$2.23B BTC, max pain $70k, P/C 0.62 (OptimistFi)"
-    },
-    {
-      "id": "waller-2026-11-20",
-      "title": "Fed Governor Waller remarks",
-      "time": "2026-11-20T13:25:00Z",
-      "note": "Result: routine welcoming remarks; Wed CNBC: 50bp \"likely necessary\""
-    },
-    {
-      "id": "umich-2026-11-20",
-      "title": "UMich consumer sentiment (Nov final)",
-      "time": "2026-11-20T15:00:00Z",
-      "note": "Result: 51.5 (in line, prelim 51.0); 1-yr inflation exp 3.7% (from 4.3%), 5-yr 3.3% (CNBC)"
-    },
-    {
-      "id": "cook-2026-11-20",
-      "title": "Fed Governor Cook speech",
-      "time": "2026-11-20T17:15:00Z",
-      "note": "\"The U.S. Economy in Global Context\" (Fed Board calendar)"
-    },
-    {
-      "id": "weekly-close-2026-11-22",
-      "title": "BTC weekly close",
-      "time": "2026-11-22T23:59:00Z",
-      "note": "Result: closed 61,271 (O 65,351 H 65,696 L 55,130, −6.2%); 7th straight red week, held 60k"
-    },
-    {
-      "id": "mstr-8k-2026-11-23",
-      "title": "Strategy weekly 8-K (BTC purchases)",
-      "time": "2026-11-23T12:00:00Z",
-      "note": "Result: +457 BTC for $29.6M at avg $64,898 (16–22 Nov); holds 851,305 BTC, avg $75,446; $212M STRC repurchased (8-K)"
-    },
-    {
-      "id": "flash-pmi-2026-11-23",
-      "title": "US S&P Global flash PMIs (Nov)",
-      "time": "2026-11-23T14:45:00Z",
-      "note": "Manufacturing + services preliminary (CNBC week ahead)"
-    },
-    {
-      "id": "conf-board-2026-11-24",
-      "title": "US Conference Board consumer confidence (Nov)",
-      "time": "2026-11-24T15:00:00Z",
-      "note": "Result: 103.3 (est ~92.5–92.8, Oct rev 91.9), highest since Jan 2025; labour differential 12.4; 1-yr infl exp 4.5% (Reuters)"
-    },
-    {
-      "id": "us-pce-gdp-2026-11-25",
-      "title": "US Oct PCE + Q3 GDP (2nd) + claims, income/spending, durables",
-      "time": "2026-11-25T13:30:00Z",
-      "note": "Result: PCE 3.8% y/y (in line), core 3.3% y/y vs 3.2% est; Q3 GDP 4.3% (from 3.4%); income +0.7%, spending +0.3% (CNBC/BEA)"
-    },
-    {
-      "id": "beige-book-2026-11-25",
-      "title": "Fed Beige Book",
-      "time": "2026-11-25T19:00:00Z",
-      "note": "Listed in CME week-ahead for 25 Nov"
-    },
-    {
-      "id": "thanksgiving-2026-11-26",
-      "title": "US Thanksgiving — markets closed",
-      "time": "2026-11-26T00:00:00Z",
-      "note": "Thin crypto liquidity; Fri 27 Nov half-day"
-    },
-    {
-      "id": "bok-2026-11-26",
-      "title": "Bank of Korea rate decision",
-      "time": "2026-11-26T01:00:00Z",
-      "note": "Result: hiked 25bp to 3.25% (5–2 vote); growth 3.9%/4.1% for 2026/27; more hikes signalled (BoK/Yonhap)"
-    },
-    {
-      "id": "deribit-expiry-2026-11-27",
-      "title": "Deribit BTC options expiry ($6.8B)",
-      "time": "2026-11-27T08:00:00Z",
-      "note": "25.4% of BTC options OI; max pain ~$70k; largest strike $65k, mostly puts (The Daily Digits/CryptoQuant). Result: BTC 62,249 high → 58,792 low into US open; $228M liqs in hour to 15:00 GMT"
-    },
-    {
-      "id": "us-half-day-2026-11-27",
-      "title": "US half-day — equities close 1pm ET",
-      "time": "2026-11-27T18:00:00Z",
-      "note": "Result: BTC ETFs −$389.0M (IBIT −327.2), 8th red day; S&P +1.6% (best week since Apr 2025), 10y 4.94% (+9 bp); BTC rejected 62,249 → close 59,923"
-    },
-    {
-      "id": "opec-2026-11-29",
-      "title": "OPEC+ ministerial meeting (2027 output policy)",
-      "time": "2026-11-29T13:00:00Z",
-      "note": "Result: targets unchanged (held through Q1 2027 per delegates); 2027 quotas/capacity baselines deferred to 6 Jun 2027 after Iraq disputed 4.9M bpd assessment (OPEC/CNBC); Brent <$96"
-    },
-    {
-      "id": "weekly-close-2026-11-29",
-      "title": "BTC weekly close",
-      "time": "2026-11-29T23:59:00Z",
-      "note": "Result: closed 60,013 (O 61,271 H 64,603 L 57,300, −2.05%); 8th straight red week; Sun wick 58,237 → 61,000 short squeeze"
-    },
-    {
-      "id": "china-pmi-2026-11-30",
-      "title": "China NBS PMIs (Nov)",
-      "time": "2026-11-30T01:30:00Z",
-      "note": "Result: manufacturing 49.4 (in line, Oct 49.3), new orders 49.4, input prices 49.5 (−7.3), composite 50.0 (NBS)"
-    },
-    {
-      "id": "mstr-8k-2026-11-30",
-      "title": "Strategy weekly 8-K (BTC purchases)",
-      "time": "2026-11-30T12:00:00Z",
-      "note": "Result: +1,195 BTC for $71.5M at avg $59,842 (23–29 Nov); holds 852,500 BTC, avg $75,424; $227M STRC repurchased (8-K)"
-    },
-    {
-      "id": "nvda-gtc-dc-2026-11-30",
-      "title": "Nvidia GTC Washington DC (30 Nov–3 Dec)",
-      "time": "2026-11-30T14:00:00Z",
-      "note": "AI policy/public-sector focus; four exec keynotes (Newsquawk week ahead); AI concentration read-through"
-    },
-    {
-      "id": "chicago-pmi-2026-11-30",
-      "title": "US Chicago PMI (Nov)",
-      "time": "2026-11-30T14:45:00Z",
-      "note": "Listed for today (Hotcoin week ahead)"
-    },
-    {
-      "id": "msci-mstr-2026-11-30",
-      "title": "MSCI removes Strategy (MSTR)",
-      "time": "2026-11-30T21:00:00Z",
-      "note": "Result: deletion executed at 30 Nov close; MSTR closed $79.55 (−2.5%); MSTR +7.34% to $85.39 on 1 Dec"
-    },
-    {
-      "id": "anthropic-lattice-2026-11-30",
-      "title": "Anthropic: Claude finds faster lattice-crypto attack",
-      "time": "2026-11-30T23:00:00Z",
-      "note": "Result: BTC wicked to 57,873 then recovered >60k; researchers: needs quantum hardware, no BTC/ETH impact (CoinDesk)"
-    },
-    {
-      "id": "monthly-close-2026-11-30",
-      "title": "BTC November monthly close",
-      "time": "2026-11-30T23:59:00Z",
-      "note": "Result: closed 59,613 vs 77,582 open (−23.2%); BTC ETFs −$423.5M (IBIT −410.0), Nov −$6.20B record"
-    },
-    {
-      "id": "ism-jolts-2026-12-01",
-      "title": "US ISM Manufacturing PMI + JOLTS",
-      "time": "2026-12-01T15:00:00Z",
-      "note": "Result: ISM 55.4 (fcst 55.0, prior 55.5), prices paid 70.2 (from 75.2), employment 54.2; JOLTS Oct 7.739M (fcst 7.45M) — highest since May 2024; 10y +13 bp to 5.06% (ISM/BLS/CNBC)"
-    },
-    {
-      "id": "nsa-pqc-2026-12-02",
-      "title": "NSA/CISA/ONCD post-quantum advisory + 8 tech firms joint statement",
-      "time": "2026-12-02T12:00:00Z",
-      "note": "Issued 2 Dec (exact time n/a). Result: urged faster PQC migration after AI-lab crypto 'discoveries'; BTC −10.3% on 3 Dec to 52,853 (low 50,855), $1.56B BTC liqs, ETFs −$715.6M (CoinDesk/CNBC/CoinGlass)"
-    },
-    {
-      "id": "adp-2026-12-02",
-      "title": "US ADP employment",
-      "time": "2026-12-02T13:15:00Z",
-      "note": "Result: 76K (vs ~75–80K est), Oct revised to 67K (ADP)"
-    },
-    {
-      "id": "us-claims-2026-12-03",
-      "title": "US weekly jobless claims",
-      "time": "2026-12-03T13:30:00Z",
-      "note": "Result: initial 181K (est 193K), lowest of 2026; continuing 1.730M (+44K) (TreasuryBonds.com)"
-    },
-    {
-      "id": "ism-services-2026-12-03",
-      "title": "US ISM Services PMI",
-      "time": "2026-12-03T15:00:00Z",
-      "note": "Result: 55.8 (fcst 54.5–54.7, prior 54.5), fastest since Feb; new orders 61.9; 10y flat 5.06% (CNBC/TreasuryBonds.com)"
-    },
-    {
-      "id": "huang-senate-2026-12-03",
-      "title": "Jensen Huang testifies to Senate Banking Committee",
-      "time": "2026-12-03T15:00:00Z",
-      "note": "Result: Huang acknowledged chips smuggled into China; NVDA −0.76% to $150.57, SOX +3.9% (Reuters/Yahoo)"
-    },
-    {
-      "id": "us-nfp-2026-12-04",
-      "title": "US November jobs report (NFP)",
-      "time": "2026-12-04T13:30:00Z",
-      "note": "Result: -6K (est +86K), UR 4.0% (est 4.1%); 10y -6bp to 5.016%, 2y 4.804% (CNBC)"
-    },
-    {
-      "id": "weekly-close-2026-12-06",
-      "title": "BTC weekly close",
-      "time": "2026-12-06T23:59:00Z",
-      "note": "Result: closed 46,429 (O 60,013 H 61,500 L 40,833, −22.6%); worst week since Jun 2022, 9th straight red week"
-    },
-    {
-      "id": "mstr-8k-2026-12-07",
-      "title": "Strategy weekly 8-K (BTC purchases)",
-      "time": "2026-12-07T13:00:00Z",
-      "note": "Result: +500 BTC for $24.1M at avg $48,270 (30 Nov–6 Dec); holds 853,000 BTC, avg $75,409; $292.7M STRC repurchased (8-K)"
-    },
-    {
-      "id": "fomc-2026-12-09",
-      "title": "FOMC decision + dot plot",
-      "time": "2026-12-09T19:00:00Z",
-      "note": "Result: unanimous 25bp hike to 4.00-4.25%; dots median 4.6% end-2027 (two more hikes), 8 of 18 see 4.75-5%; BTC 50.57k→49.84k in an hour (Cointelegraph)"
-    },
-    {
-      "id": "us-cpi-2026-12-10",
-      "title": "US CPI (Nov)",
-      "time": "2026-12-10T13:30:00Z",
-      "note": "Result: -0.1% m/m, 3.7% y/y; core +0.2% m/m, 2.9% y/y, all in line; BTC spiked ~48.8k then faded (CoinDesk)"
-    },
-    {
-      "id": "weekly-close-2026-12-13",
-      "title": "BTC weekly close",
-      "time": "2026-12-13T23:59:00Z",
-      "note": "Watch 45.6k (11 Dec low) / 50k reclaim; 51.1k = 7d high; MACD bull cross confirmed 12 Dec"
-    },
     {
       "id": "g20-trump-xi-2026-12-14",
       "title": "G20 Miami: Trump–Xi meeting (14–15 Dec)",
@@ -744,6 +425,36 @@
       "title": "BoJ policy decision; US quad witching; UMich final",
       "time": "2026-12-18T03:00:00Z",
       "note": "BoJ time approximate (Newsquawk)"
+    },
+    {
+      "id": "us-pce-2026-12-23",
+      "title": "US PCE (Nov) + Q3 GDP (3rd est.)",
+      "time": "2026-12-23T13:30:00Z",
+      "note": "Result: PCE +0.1% m/m, 3.8% y/y (vs 3.7% est); core +0.2% m/m, 3.4% y/y; Q3 GDP 4.3%. Jan hike odds jumped to 85%."
+    },
+    {
+      "id": "xmas-early-close-2026-12-24",
+      "title": "Christmas Eve early close (US) / Christmas Day closure",
+      "time": "2026-12-24T18:00:00Z",
+      "note": "US equities close 13:00 ET, bonds 14:00 ET; markets closed 25 Dec. Expect thin holiday liquidity."
+    },
+    {
+      "id": "btc-opex-2026-12-25",
+      "title": "Deribit BTC year-end options expiry (~$9.69B)",
+      "time": "2026-12-25T08:00:00Z",
+      "note": "Major Christmas Day settlement (~$9.69B notional per Bitget/Deribit 22 Dec data)."
+    },
+    {
+      "id": "us-china-truce-2027-01-10",
+      "title": "US–China Busan trade truce expiry",
+      "time": "2027-01-10T00:00:00Z",
+      "note": "Rare earths/chips watch."
+    },
+    {
+      "id": "fomc-jan-2027",
+      "title": "FOMC policy decision (26–27 Jan)",
+      "time": "2027-01-27T19:00:00Z",
+      "note": "Current range 4.00–4.25%; CME FedWatch pricing 85% odds of 25bp hike post-PCE."
     }
   ]
 }
