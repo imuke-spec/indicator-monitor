@@ -7,23 +7,23 @@
     "calendar": "Extra events merged with the hard-coded list: [{ id, title, time (ISO-8601), note? }].",
     "confidence": "{ score: number 0-100, prev?: previous score, asOf: ISO-8601 timestamp, rationale?: string, history?: [{ date: 'YYYY-MM-DD', score: number }], factors?: [{ category: string, factor: string, state: string, impact: 'positive'|'negative'|'neutral' }] }. Backward compatible: omit the field or omit factors on older files. The page renders the dial and factor table from this object only (no live API)."
   },
-  "asOf": "2026-12-24T07:00:00Z",
+  "asOf": "2026-12-25T06:50:00Z",
   "macro": {
     "us2y": {
-      "value": 4.86,
-      "asOf": "2026-12-23",
+      "value": 4.85,
+      "asOf": "2026-12-24",
       "source": "US Treasury daily par yield curve",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
     },
     "us10y": {
-      "value": 5.03,
-      "asOf": "2026-12-23",
+      "value": 5.04,
+      "asOf": "2026-12-24",
       "source": "US Treasury daily par yield curve",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
     },
     "hyCredit": {
-      "value": 3.58,
-      "asOf": "2026-12-22",
+      "value": 3.55,
+      "asOf": "2026-12-23",
       "source": "ICE BofA HY OAS",
       "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
     }
@@ -32,9 +32,17 @@
     "source": "Farside",
     "url": "https://farside.co.uk/btc/",
     "altUrl": "https://sosovalue.com/assets/etf/us-btc-spot",
-    "latestDate": "2026-12-23",
+    "latestDate": "2026-12-24",
     "unit": "USD millions",
     "days": [
+      {
+        "date": "2026-12-24",
+        "total": 281.7,
+        "IBIT": 135.7,
+        "FBTC": 140.8,
+        "BITB": 5.2,
+        "note": "Farside; ARKB/BTCO/EZBC/BRRR/HODL/BTCW/MSBT/GBTC/BTC all 0.0"
+      },
       {
         "date": "2026-12-23",
         "total": 19.8,
@@ -160,37 +168,16 @@
         "MSBT": -40.2,
         "others": 3.4,
         "note": "Farside; TBIT mapped to ARKB; others = BTCO/EZBC/BRRR/HODL/BTCW/BTC"
-      },
-      {
-        "date": "2026-12-04",
-        "total": -535.7,
-        "IBIT": -528.4,
-        "FBTC": 0,
-        "BITB": -10.5,
-        "ARKB": 6.7,
-        "BTCO": 0,
-        "EZBC": 0,
-        "BRRR": 0,
-        "HODL": 0,
-        "BTCW": 0,
-        "MSBT": 3.5,
-        "GBTC": -11.3,
-        "BTC": 4.3,
-        "note": "Cascade day (BTC low 42,000); IBIT 99% of outflow; week -1,799.0, Dec MTD -1,375.5"
       }
     ]
   },
   "strategyAvgCost": 75340,
   "confidence": {
-    "score": 20,
-    "prev": 12,
-    "asOf": "2026-12-24T07:00:00Z",
-    "rationale": "Rebound holds above $44.5k with expanding MACD (+966), tighter HY OAS (3.58%) and small ETF inflow (+$19.8M), but 10y at 5.03%, 85% Jan hike odds, SELL RMI and tomorrow's $9.69B expiry cap conviction.",
+    "score": 26,
+    "prev": 20,
+    "asOf": "2026-12-25T06:50:00Z",
+    "rationale": "Rebound reclaimed EMA21 ($48.8k) on +$281.7M ETF inflow (zero GBTC bleed), tightening HY OAS (3.55%) and expanding MACD (+1,175), but 10y at 5.04%, 85% Jan hike odds, SELL RMI and $10.07B expiry in 1h cap conviction.",
     "history": [
-      {
-        "date": "2026-11-17",
-        "score": 12
-      },
       {
         "date": "2026-11-18",
         "score": 13
@@ -306,79 +293,83 @@
       {
         "date": "2026-12-24",
         "score": 20
+      },
+      {
+        "date": "2026-12-25",
+        "score": 26
       }
     ],
     "factors": [
       {
         "category": "Macro / Cost of Money",
         "factor": "Treasury yields",
-        "state": "10y 5.03%, 2y 4.86%, 30y 5.42% (23 Dec); 2s10s +17bps",
+        "state": "10y 5.04%, 2y 4.85%, 30y 5.43% (24 Dec); 2s10s +19bps",
         "impact": "negative"
       },
       {
         "category": "Macro / Cost of Money",
         "factor": "Fed path / PCE",
-        "state": "Nov PCE 3.8% y/y (core 3.4%); 85% odds Jan 25bp hike",
+        "state": "Nov PCE 3.8% y/y (core 3.4%); 85% odds Jan 25bp hike (carry)",
         "impact": "negative"
       },
       {
         "category": "Macro / Cost of Money",
         "factor": "Credit spreads",
-        "state": "HY OAS 3.58% (22 Dec), down 33bps from 3.91% peak",
+        "state": "HY OAS 3.55% (23 Dec), −36bps from 3.91% peak",
         "impact": "positive"
       },
       {
         "category": "Macro / Cost of Money",
         "factor": "WTI crude oil",
-        "state": "$86.64/bbl (22 Dec), +$8.91 since 15 Dec",
+        "state": "$86.64/bbl (22 Dec carry; US holiday)",
         "impact": "negative"
       },
       {
         "category": "Flows & Positioning",
         "factor": "Spot BTC ETFs",
-        "state": "+$19.8M on 23 Dec (IBIT +$58.7M, GBTC -$39.2M); -$1.18B since 14 Dec",
-        "impact": "negative"
+        "state": "+$281.7M on 24 Dec (FBTC +$140.8M, IBIT +$135.7M, GBTC $0); 2d +$301.5M",
+        "impact": "positive"
       },
       {
         "category": "Flows & Positioning",
         "factor": "Strategy",
-        "state": "+1,500 BTC at $45,551; 855k held, avg cost $75,340",
+        "state": "855k BTC held, avg $75,340 (~34.0% underwater; carry)",
         "impact": "neutral"
       },
       {
         "category": "Flows & Positioning",
         "factor": "Derivatives / OI",
-        "state": "HL OI $2.34B, funding +0.01%/8h; $176.9M 24h liqs (50/50)",
+        "state": "HL OI $2.39B, funding +0.010%/8h, prem −0.062%; CoinGlass liqs not pulled",
         "impact": "neutral"
       },
       {
         "category": "Market Structure & Sentiment",
         "factor": "Trend / RMI",
-        "state": "RMI SELL since 15 Oct (34.85); 30.5% under SMA200 ($68,561)",
+        "state": "RMI SELL since 15 Oct (36.81, line 47,477); −27.4% under SMA200 ($68,502)",
         "impact": "negative"
       },
       {
         "category": "Market Structure & Sentiment",
         "factor": "Momentum",
-        "state": "MACD bull cross expanding (hist +966); above EMA12, below EMA21",
+        "state": "MACD bull cross expanding (hist +1,175); above EMA12 ($47.6k) & EMA21 ($48.8k)",
         "impact": "positive"
       },
       {
         "category": "Market Structure & Sentiment",
         "factor": "Fear & Greed",
-        "state": "13, Extreme Fear (up from 5 on 15 Dec)",
+        "state": "15, Extreme Fear (up from 13)",
         "impact": "neutral"
       },
       {
         "category": "Event Risk",
         "factor": "Options expiry",
-        "state": "~$9.69B Deribit BTC options expire tomorrow (25 Dec)",
+        "state": "$10.07B Deribit quarterly BTC options expire 08:00 GMT today; $50k heavy",
         "impact": "negative"
       },
       {
         "category": "Event Risk",
         "factor": "Policy calendar",
-        "state": "Holiday thin liq; Dec FOMC minutes + 10 Jan US-China truce",
+        "state": "Christmas thin liquidity; 10 Jan US–China truce & 27 Jan FOMC",
         "impact": "neutral"
       },
       {
@@ -390,7 +381,7 @@
       {
         "category": "Structural",
         "factor": "Treasury buyer bid",
-        "state": "Strategy stepped up buys, still ~36.8% below cost",
+        "state": "Strategy still ~34.0% below avg cost; corporate bid intact",
         "impact": "neutral"
       }
     ]
@@ -440,9 +431,9 @@
     },
     {
       "id": "btc-opex-2026-12-25",
-      "title": "Deribit BTC year-end options expiry (~$9.69B)",
+      "title": "Deribit BTC quarterly options expiry ($10.07B)",
       "time": "2026-12-25T08:00:00Z",
-      "note": "Major Christmas Day settlement (~$9.69B notional per Bitget/Deribit 22 Dec data)."
+      "note": "$10.07B expires 08:00 UTC (39.1% of OI); max pain $60k (ITM put skew), $50k strike heavy ($248.6M puts / $130.8M calls), P/C 0.59."
     },
     {
       "id": "us-china-truce-2027-01-10",
