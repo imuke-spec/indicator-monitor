@@ -7,7 +7,7 @@
     "calendar": "Extra events merged with the hard-coded list: [{ id, title, time (ISO-8601), note? }].",
     "confidence": "{ score: number 0-100, prev?: previous score, asOf: ISO-8601 timestamp, rationale?: string, history?: [{ date: 'YYYY-MM-DD', score: number }], factors?: [{ category: string, factor: string, state: string, impact: 'positive'|'negative'|'neutral' }] }. Backward compatible: omit the field or omit factors on older files. The page renders the dial and factor table from this object only (no live API)."
   },
-  "asOf": "2026-12-26T07:01:00Z",
+  "asOf": "2026-12-27T07:00:00Z",
   "macro": {
     "us2y": {
       "value": 4.85,
@@ -174,14 +174,10 @@
   "strategyAvgCost": 75340,
   "confidence": {
     "score": 25,
-    "prev": 26,
-    "asOf": "2026-12-26T07:01:00Z",
-    "rationale": "Post-expiry rejection off $50.7k leaves BTC clinging to EMA21 ($48.9k) with cleared opex overhang and flat funding, but 10y at 5.04%, 85% Jan hike odds, SELL RMI and −28.4% below SMA200 cap conviction.",
+    "prev": 25,
+    "asOf": "2026-12-27T07:00:00Z",
+    "rationale": "BTC stabilizes above EMA21 ($48.9k) on calm weekend liqs ($39.6M) and positive dealer gamma, but lower highs under $50k, a patched Coinbase corporate-funds exploit, 10y at 5.04% with 85% Jan hike odds, SELL RMI and −27.9% below SMA200 keep conviction capped.",
     "history": [
-      {
-        "date": "2026-11-19",
-        "score": 11
-      },
       {
         "date": "2026-11-20",
         "score": 9
@@ -297,6 +293,10 @@
       {
         "date": "2026-12-26",
         "score": 25
+      },
+      {
+        "date": "2026-12-27",
+        "score": 25
       }
     ],
     "factors": [
@@ -327,43 +327,43 @@
       {
         "category": "Flows & Positioning",
         "factor": "Strategy",
-        "state": "855k BTC, avg $75,340 (~35.0% underwater; carry)",
+        "state": "855k BTC, avg $75,340 (~34.5% underwater; carry)",
         "impact": "neutral"
       },
       {
         "category": "Flows & Positioning",
         "factor": "Derivatives / liqs",
-        "state": "24h liqs $298.5M (57% shorts); HL OI $2.38B, flat funding",
+        "state": "24h liqs $39.6M (52% longs); BTC OI $35.4B (−1.9%), HL funding +0.00125%/h",
         "impact": "neutral"
       },
       {
         "category": "Market Structure & Sentiment",
         "factor": "Trend / RMI",
-        "state": "RMI SELL since 15 Oct (37.34 vs line 47,710); −28.4% below SMA200",
+        "state": "RMI SELL since 15 Oct (40.31 vs line $47,749); −27.9% below SMA200",
         "impact": "negative"
       },
       {
         "category": "Market Structure & Sentiment",
         "factor": "Momentum",
-        "state": "Price barely above EMA21 ($48.9k); MACD hist +1,176, ticking flat",
+        "state": "Holding above EMA21 ($48.9k); MACD hist +1,169, flattening",
         "impact": "neutral"
       },
       {
         "category": "Market Structure & Sentiment",
         "factor": "Fear & Greed",
-        "state": "15, Extreme Fear (unchanged)",
+        "state": "16, Extreme Fear (up from 15)",
         "impact": "neutral"
       },
       {
         "category": "Event Risk",
-        "factor": "Options expiry",
-        "state": "Deribit Xmas expiry settled $49,697; $50k calls wiped, risk cleared",
-        "impact": "positive"
+        "factor": "Exchange security",
+        "state": "Coinbase patched corporate-funds exploit; customer funds untouched",
+        "impact": "negative"
       },
       {
         "category": "Event Risk",
         "factor": "Policy calendar",
-        "state": "Weekend/holiday thin tape; US reopens 28 Dec; 10 Jan truce, 27 Jan FOMC",
+        "state": "Sunday thin tape; US reopens 28 Dec; 10 Jan truce, 27 Jan FOMC",
         "impact": "neutral"
       },
       {
@@ -375,7 +375,7 @@
       {
         "category": "Structural",
         "factor": "Treasury buyer bid",
-        "state": "Strategy ~35.0% below avg cost; corporate bid intact",
+        "state": "Strategy ~34.5% below avg cost; corporate bid intact",
         "impact": "neutral"
       }
     ]
