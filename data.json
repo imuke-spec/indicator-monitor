@@ -7,23 +7,23 @@
     "calendar": "Extra events merged with the hard-coded list: [{ id, title, time (ISO-8601), note? }].",
     "confidence": "{ score: number 0-100, prev?: previous score, asOf: ISO-8601 timestamp, rationale?: string, history?: [{ date: 'YYYY-MM-DD', score: number }], factors?: [{ category: string, factor: string, state: string, impact: 'positive'|'negative'|'neutral' }] }. Backward compatible: omit the field or omit factors on older files. The page renders the dial and factor table from this object only (no live API)."
   },
-  "asOf": "2026-12-28T07:00:00Z",
+  "asOf": "2026-12-29T07:00:00Z",
   "macro": {
     "us2y": {
       "value": 4.85,
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-28",
       "source": "US Treasury daily par yield curve",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
     },
     "us10y": {
       "value": 5.04,
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-28",
       "source": "US Treasury daily par yield curve",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
     },
     "hyCredit": {
-      "value": 3.55,
-      "asOf": "2026-12-23",
+      "value": 3.53,
+      "asOf": "2026-12-24",
       "source": "ICE BofA HY OAS",
       "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
     }
@@ -32,9 +32,17 @@
     "source": "Farside",
     "url": "https://farside.co.uk/btc/",
     "altUrl": "https://sosovalue.com/assets/etf/us-btc-spot",
-    "latestDate": "2026-12-24",
+    "latestDate": "2026-12-28",
     "unit": "USD millions",
     "days": [
+      {
+        "date": "2026-12-28",
+        "total": 147.8,
+        "IBIT": 78.1,
+        "FBTC": 67.6,
+        "others": 2.1,
+        "note": "Farside; others = BTC mini 2.1; BITB/TBIT(ARKB)/BTCO/EZBC/BRRR/HODL/BTCW/MSBT/GBTC 0.0"
+      },
       {
         "date": "2026-12-24",
         "total": 281.7,
@@ -158,30 +166,16 @@
         "GBTC": -11,
         "others": -3.1,
         "note": "Farside; TBIT mapped to ARKB; others = BTCO/EZBC/BRRR/HODL/BTCW/BTC"
-      },
-      {
-        "date": "2026-12-07",
-        "total": 214,
-        "IBIT": -119.6,
-        "FBTC": 340.4,
-        "ARKB": 30,
-        "MSBT": -40.2,
-        "others": 3.4,
-        "note": "Farside; TBIT mapped to ARKB; others = BTCO/EZBC/BRRR/HODL/BTCW/BTC"
       }
     ]
   },
   "strategyAvgCost": 75340,
   "confidence": {
-    "score": 22,
-    "prev": 25,
-    "asOf": "2026-12-28T07:00:00Z",
-    "rationale": "Rejection under $50k and loss of EMA21 into thin year-end tape, 10y ~5% with 85% Jan hike odds and SELL RMI 29% below SMA200 outweigh Extreme Fear (13) and last ETF print of +$281.7M.",
+    "score": 23,
+    "prev": 22,
+    "asOf": "2026-12-29T07:00:00Z",
+    "rationale": "RMI still sell and −28% under the 200D, 10y 5.04% with a Jan hike priced; offset by three straight ETF inflow days and tighter HY — bounce, not trend.",
     "history": [
-      {
-        "date": "2026-11-21",
-        "score": 7
-      },
       {
         "date": "2026-11-22",
         "score": 9
@@ -297,79 +291,95 @@
       {
         "date": "2026-12-28",
         "score": 22
+      },
+      {
+        "date": "2026-12-29",
+        "score": 23
       }
     ],
     "factors": [
       {
         "category": "Macro / Cost of Money",
-        "factor": "10y Treasury",
-        "state": "~5.02–5.04%, near cycle high",
+        "factor": "UST 10y",
+        "state": "5.04%, pinned above 5%",
         "impact": "negative"
       },
       {
         "category": "Macro / Cost of Money",
-        "factor": "Fed path",
-        "state": "85% Jan hike odds; core PCE 3.4%",
+        "factor": "2y / Fed path",
+        "state": "2y 4.85%, Jan hike ~85% priced",
         "impact": "negative"
       },
       {
         "category": "Macro / Cost of Money",
-        "factor": "HY credit spread",
-        "state": "HY OAS 3.55%, tight",
-        "impact": "neutral"
+        "factor": "HY OAS",
+        "state": "3.53%, tighter from 3.91% mid-Dec",
+        "impact": "positive"
+      },
+      {
+        "category": "Macro / Cost of Money",
+        "factor": "AI concentration",
+        "state": "Semis/AI still lead risk; concentration unresolved",
+        "impact": "negative"
       },
       {
         "category": "Flows & Positioning",
         "factor": "Spot BTC ETFs",
-        "state": "24 Dec +$281.7M (FBTC/IBIT led); no print since",
+        "state": "+$147.8M Mon, third inflow day",
         "impact": "positive"
       },
       {
         "category": "Flows & Positioning",
-        "factor": "Perp funding / OI",
-        "state": "OKX funding +0.006%/8h; OI ~$1.68B, flat",
+        "factor": "Strategy",
+        "state": "No BTC buy; $242.6M STRC buyback",
+        "impact": "neutral"
+      },
+      {
+        "category": "Flows & Positioning",
+        "factor": "Funding / OI",
+        "state": "Funding flat, OKX OI 33.5k BTC",
         "impact": "neutral"
       },
       {
         "category": "Market Structure & Sentiment",
         "factor": "Trend",
-        "state": "RMI SELL, −29% under SMA200, EMA12<EMA21",
+        "state": "RMI sell, −28% under 200D SMA",
         "impact": "negative"
       },
       {
         "category": "Market Structure & Sentiment",
         "factor": "Momentum",
-        "state": "MACD hist +1,057, shrinking",
+        "state": "MACD bull side but fading; price just over EMA21",
         "impact": "neutral"
       },
       {
         "category": "Market Structure & Sentiment",
         "factor": "Sentiment",
-        "state": "F&G 13 Extreme Fear (contrarian)",
+        "state": "F&G 12 Extreme Fear",
         "impact": "neutral"
       },
       {
         "category": "Event Risk",
         "factor": "FOMC minutes",
-        "state": "Wed 30 Dec, hawkish skew",
+        "state": "Wed 30 Dec 19:00 GMT, hawkish risk",
         "impact": "negative"
       },
       {
         "category": "Event Risk",
-        "factor": "Year-end liquidity",
-        "state": "Thin; BTC down Xmas–NYE 7 of 10 yrs",
-        "impact": "negative"
+        "factor": "Holiday liquidity",
+        "state": "Thin tape; US shut 1 Jan",
+        "impact": "neutral"
       },
       {
         "category": "Structural",
         "factor": "Strategy cost basis",
-        "state": "Avg $75,340, ~36% above spot",
+        "state": "Avg $75,340, ~35% underwater",
         "impact": "negative"
       },
       {
         "category": "Structural",
-        "factor": "AI concentration",
-        "state": "Equity leadership narrow; diversify away from single-name AI",
+        "factor": "ETF base",
+        "state": "Farside cumulative +$49.3B net",
         "impact": "neutral"
       }
     ]
