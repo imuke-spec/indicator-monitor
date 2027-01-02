@@ -7,7 +7,7 @@
     "calendar": "Extra events merged with the hard-coded list: [{ id, title, time (ISO-8601), note? }].",
     "confidence": "{ score: number 0-100, prev?: previous score, asOf: ISO-8601 timestamp, rationale?: string, history?: [{ date: 'YYYY-MM-DD', score: number }], factors?: [{ category: string, factor: string, state: string, impact: 'positive'|'negative'|'neutral' }] }. Backward compatible: omit the field or omit factors on older files. The page renders the dial and factor table from this object only (no live API)."
   },
-  "asOf": "2027-01-01T07:05:00Z",
+  "asOf": "2027-01-02T07:05:00Z",
   "macro": {
     "us2y": {
       "value": 4.98,
@@ -32,9 +32,16 @@
     "source": "Farside",
     "url": "https://farside.co.uk/btc/",
     "altUrl": "https://sosovalue.com/assets/etf/us-btc-spot",
-    "latestDate": "2026-12-30",
+    "latestDate": "2026-12-31",
     "unit": "USD millions",
     "days": [
+      {
+        "date": "2026-12-31",
+        "total": -32.4,
+        "IBIT": -6.7,
+        "FBTC": -25.7,
+        "note": "Farside; BITB/TBIT(ARKB)/BTCO/EZBC/HODL/BTCW/MSBT/GBTC/BTC mini 0.0; BRRR n/a"
+      },
       {
         "date": "2026-12-30",
         "total": 53.2,
@@ -153,31 +160,16 @@
         "IBIT": -75.8,
         "FBTC": -121.4,
         "note": "Farside; TBIT mapped to ARKB; others = BTCO/EZBC/BRRR/HODL/BTCW/BTC"
-      },
-      {
-        "date": "2026-12-10",
-        "total": -40.8,
-        "IBIT": 40.8,
-        "FBTC": -41.2,
-        "BITB": -8.7,
-        "MSBT": -7.7,
-        "GBTC": -31.3,
-        "others": 7.3,
-        "note": "Farside; TBIT mapped to ARKB; others = BTCO/EZBC/BRRR/HODL/BTCW/BTC"
       }
     ]
   },
   "strategyAvgCost": 75340,
   "confidence": {
-    "score": 22,
-    "prev": 25,
-    "asOf": "2027-01-01T07:05:00Z",
-    "rationale": "Rejected at 51.7k as 2y/10y jumped 15bp to 4.98%/5.21%; RMI sell, 27% under 200D, flat ETF tape and hike-pricing Fed keep conviction low.",
+    "score": 18,
+    "prev": 22,
+    "asOf": "2027-01-02T07:05:00Z",
+    "rationale": "RMI sell intact, price lost both EMAs and 47k, F&G 12, ETF flows flat-to-negative, 10y 5.21% — only a washed-out, long-flushed tape keeps it off the floor.",
     "history": [
-      {
-        "date": "2026-11-25",
-        "score": 10
-      },
       {
         "date": "2026-11-26",
         "score": 12
@@ -293,80 +285,96 @@
       {
         "date": "2027-01-01",
         "score": 22
+      },
+      {
+        "date": "2027-01-02",
+        "score": 18
       }
     ],
     "factors": [
       {
         "category": "Macro / Cost of Money",
-        "factor": "US Treasury yields",
-        "state": "2y 4.98% / 10y 5.21%, +15bp on 31 Dec",
+        "factor": "US 10y yield",
+        "state": "5.21%, +15bp into year-end",
         "impact": "negative"
       },
       {
         "category": "Macro / Cost of Money",
-        "factor": "Fed path",
-        "state": "Jan hike ~85% priced; hawkish minutes",
+        "factor": "2s10s curve",
+        "state": "+23bp bear-steepening",
         "impact": "negative"
       },
       {
         "category": "Macro / Cost of Money",
-        "factor": "HY credit spreads",
-        "state": "OAS 3.56%, tight but edging wider",
+        "factor": "HY OAS",
+        "state": "3.56%, tight — no credit stress",
         "impact": "neutral"
       },
       {
         "category": "Macro / Cost of Money",
         "factor": "AI concentration",
-        "state": "Equity leadership narrow; diversify away from single-name AI",
+        "state": "equity leadership still narrow; diversification bid not reaching BTC",
         "impact": "negative"
       },
       {
         "category": "Flows & Positioning",
         "factor": "Spot BTC ETFs",
-        "state": "30 Dec +$53.2M; 31 Dec IBIT/FBTC pending",
+        "state": "31 Dec −$32.4M (FBTC −25.7, IBIT −6.7)",
+        "impact": "negative"
+      },
+      {
+        "category": "Flows & Positioning",
+        "factor": "Funding / OI",
+        "state": "OKX funding ~0.003%/8h flat; OI 33.9k BTC",
         "impact": "neutral"
       },
       {
         "category": "Flows & Positioning",
-        "factor": "Perp funding / OI",
-        "state": "HL funding +0.00125%/h, OI 55.6k BTC",
-        "impact": "neutral"
+        "factor": "Liquidations",
+        "state": "$128.8M 24h, 91% longs — longs flushed",
+        "impact": "positive"
       },
       {
         "category": "Market Structure & Sentiment",
         "factor": "Trend",
-        "state": "RMI sell, 27% below 200D SMA",
+        "state": "RMI sell since 15 Oct; −30.9% under SMA200",
         "impact": "negative"
       },
       {
         "category": "Market Structure & Sentiment",
         "factor": "Momentum",
-        "state": "MACD bullish but histogram fading",
-        "impact": "neutral"
+        "state": "MACD hist +531 shrinking 4 days; price lost EMA12/21",
+        "impact": "negative"
       },
       {
         "category": "Market Structure & Sentiment",
-        "factor": "Sentiment",
-        "state": "F&G 19 Extreme Fear (contrarian)",
+        "factor": "Fear & Greed",
+        "state": "12 Extreme Fear (from 19) — contrarian",
         "impact": "positive"
       },
       {
         "category": "Event Risk",
-        "factor": "US–China truce expiry",
-        "state": "10 Jan, rare earths/chips",
-        "impact": "negative"
+        "factor": "US data",
+        "state": "CPI + payrolls Wed 13 Jan 13:30 UK",
+        "impact": "neutral"
       },
       {
         "category": "Event Risk",
-        "factor": "FOMC",
-        "state": "26–27 Jan, hike risk",
+        "factor": "US–China truce",
+        "state": "Busan truce expiry 10 Jan",
         "impact": "negative"
       },
       {
         "category": "Structural",
         "factor": "Strategy cost basis",
-        "state": "Avg $75,340, underwater ~34%",
+        "state": "avg $75,340 — spot ~38% under",
         "impact": "negative"
+      },
+      {
+        "category": "Structural",
+        "factor": "Weekend liquidity",
+        "state": "thin books, moves exaggerated",
+        "impact": "neutral"
       }
     ]
   },
@@ -436,6 +444,18 @@
       "title": "US–China Busan trade truce expiry",
       "time": "2027-01-10T00:00:00Z",
       "note": "Rare earths/chips watch."
+    },
+    {
+      "id": "us-cpi-nfp-2027-01-13",
+      "title": "US CPI (Dec) + Employment Situation (Dec)",
+      "time": "2027-01-13T13:30:00Z",
+      "note": "BLS Jan 2027 schedule: both Wed 13 Jan 08:30 ET"
+    },
+    {
+      "id": "us-ppi-2027-01-14",
+      "title": "US PPI (Dec)",
+      "time": "2027-01-14T13:30:00Z",
+      "note": "BLS schedule, Thu 14 Jan 08:30 ET"
     },
     {
       "id": "fomc-jan-2027",
